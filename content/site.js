@@ -901,7 +901,6 @@ window.SITE = {
         "Engagement scheduled to conclude at the end of October 2026 following an organisational restructure and programme closure.",
         "Technology & tools: OpenAI, Microsoft Copilot, Workato, Power Automate, Next Matter, BambooHR, SmartRecruiters, DocuSign, iManage, Veremark and custom applications."
       ],
-      "plannedEnd": "Ends October 2026",
       "endDate": "2026-10-31",
       "benefits": [
         {
@@ -1622,6 +1621,11 @@ window.SITE = {
         "name": "Insurance",
         "detail": "Underwriting, digital claims, integration and data migration",
         "icon": "assets/sector-icons/watercolour-v004/insurance.svg"
+      },
+      {
+        "name": "Human resources",
+        "detail": "HR transformation across the colleague lifecycle",
+        "icon": "assets/sector-icons/watercolour-v004/human-resources.svg"
       }
     ],
     "tools": [
@@ -2288,7 +2292,7 @@ window.SITE = {
         ]
       }
     ],
-    "sectorsNote": "8 industries across 4 sectors",
+    "sectorsNote": "9 industries across 4 sectors",
     "sectors": [
       {
         "group": "Financial Services & Commercial Platforms",
