@@ -318,6 +318,7 @@ window.SITE = {
       ],
       "storyIcons": {
         "Executive Summary": "flag",
+        "Vision & Operating Model": "people",
         "Current situation": "compass",
         "Product vision": "star",
         "Key decisions": "layers",
@@ -333,6 +334,10 @@ window.SITE = {
           "p": [
             "<p>As I led Reward’s global expansion through the <a class=\"inline-link\" href=\"case.html?id=reward-gmm\">Global Merchant Marketplace (GMM)</a>, cardholder servicing was already on the roadmap—but the real challenge went far beyond building another product. Support was split across disconnected teams, bank-specific processes, and manual tools that could never scale to serve millions of international cardholders. I brought those fragmented operational and technical groups together behind a single vision and operating model, delivering Service Hive: a centralised, API-driven servicing platform built for global banking clients. By standardising internal workflows and embedding automated resolutions directly into partner bank channels, Service Hive cut cardholder queries by 80%, delivered over £150K in annual operational savings per bank partnership, and turned servicing into a new revenue stream.</p>"
           ]
+        },
+        {
+          "h": "Vision & Operating Model",
+          "p": "Solving the problem meant building an organisational capability, not just software. Inspired by how a hive operates—distinct roles working in tight coordination toward a shared goal—I brought business operations, product owners, architects, product designers, and engineers together into a single cross-functional community, Service Hive, aligned around a unified Target Operating Model. Rather than continuing to maintain bespoke, bank-specific portals, we committed to one centralised, API-driven platform integrated with Reward’s core content management system and external banking channels. The model shifted servicing from reactive ticket handling to anticipatory support, establishing standardised workflows and clear accountability measured directly against realised operational efficiency."
         },
         {
           "h": "Current situation",

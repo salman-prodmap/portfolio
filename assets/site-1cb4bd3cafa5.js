@@ -718,7 +718,7 @@ window.portfolioHome = function(S) {
     <section class="cs2-story-sec ${caseClass}">
       <div class="wrap">
         <div class="cs2-story-head">
-          <h2>${c.id === 'reward-gmm' ? 'From concept to global platform' : c.id === 'olcs' ? 'From complex policy to a clearer service' : c.id === 'liberty-equine' ? 'From manual underwriting to a broker product' : c.id === 'service-hive' ? 'From fragmented support to global servicing' : c.id === 'hr-coc' ? 'From manual tracking to intelligent automation' : c.id === 'copyrite-genuscan' ? 'From an idea to customer rollout' : 'The full story'}</h2>
+          <h2>${c.id === 'reward-gmm' ? 'From Concept to Flagship Global Platform' : c.id === 'olcs' ? 'From complex policy to a clearer service' : c.id === 'liberty-equine' ? 'From manual underwriting to a broker product' : c.id === 'service-hive' ? 'From fragmented support to global servicing' : c.id === 'hr-coc' ? 'From manual tracking to intelligent automation' : c.id === 'copyrite-genuscan' ? 'From an idea to customer rollout' : 'The full story'}</h2>
           ${!editorialClass?`<button type="button" class="cs2-toggle" aria-expanded="true" aria-controls="cs2-story">
             <span class="lbl-more">Read the full story</span><span class="lbl-less">Hide the full story</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
@@ -729,7 +729,7 @@ window.portfolioHome = function(S) {
             ${story.map((b, k) => `
               <article class="cs2-step" id="case-section-${k+1}" tabindex="-1">
                 <span class="cs2-ic">${icon((c.storyIcons || {})[b.h] || 'doc')}</span>
-                <h3>${b.h}</h3>
+                ${c.id === 'reward-gmm' && k === 0 ? '' : `<h3>${b.h}</h3>`}
                 ${blockText(b)}
               </article>${c.id === 'service-hive' && b.h === 'Product vision' ? `<figure class="service-hive-team-visual"><picture><source media="(max-width:640px)" srcset="assets/service-hive-team-mobile-approved-v001.png" width="780" height="634"><img src="assets/service-hive-team-comic-neue-light-approved-v002.webp" width="1700" height="1162" alt="Service Hive brings together business operations, product owners, architects, product designers and engineers." loading="lazy"></picture></figure>` : ''}${c.id === 'reward-gmm' && b.h === 'From Concept to Flagship Global Platform' ? `<div class="gmm-story-visual"><div class="gmm-visual-heading"><p class="section-label">The loyalty platform</p><h2>Connecting retailers, banks and consumers.</h2></div>${window.portfolioGmmEcosystem()}</div>` : ''}${c.id === 'reward-gmm' && b.h === 'Platform Architecture and Commercial Design' ? window.portfolioGmmVisuals() : ''}`).join('')}
           </div>
