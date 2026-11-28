@@ -128,7 +128,7 @@ window.SITE = {
       "id": "reward-gmm",
       "short": "Global Merchant Marketplace",
       "featured": true,
-      "title": "Driving Global Expansion through API-Based Loyalty Platform",
+      "title": "Building a Global, Multi-Tenant B2B2C Loyalty Platform for Tier-1 Banks and Retailers",
       "company": "Reward Insights",
       "year": "2021–2023",
       "tags": [
@@ -192,12 +192,12 @@ window.SITE = {
         ]
       ],
       "storyIcons": {
-        "Strategic Initiative": "flag",
-        "Transformation": "compass",
-        "Rapid Deployment": "bolt",
-        "Outstanding Results": "chart",
-        "Conclusion": "star",
-        "Also": "plus"
+        "From Concept to Flagship Global Platform": "flag",
+        "Product Leadership and the Golden Thread": "compass",
+        "Platform Architecture and Commercial Design": "layers",
+        "Partnerships and Servicing": "people",
+        "Impact and Commercial Outcomes": "chart",
+        "Media coverage": "star"
       },
       "role": "Senior Product Manager & Architecture Lead",
       "results": [
@@ -220,39 +220,44 @@ window.SITE = {
       ],
       "story": [
         {
-          "h": "Strategic Initiative",
-          "p": "Reward, originally a bespoke solution provider, carved a niche in the UK market, serving major financial institutions with tailor-made technology solutions for loyalty programs. With a legacy of delivering £1 billion in cashback over the last decade, Reward set its sights on global expansion, spurred by the directive to find a solution. As Senior Product Manager and Architecture Lead, I took on the challenge and transformed Reward into a major global player in the fintech industry."
-        },
-        {
-          "h": "Transformation",
+          "h": "From Concept to Flagship Global Platform",
           "p": [
-            "The transformation journey encompassed three pivotal challenges:",
-            "<ol class=\"cs-list\"><li><b>Strategic Alliance:</b> I spearheaded efforts to forge strategic partnerships vital for global expansion. This involved establishing alliances with industry giants like VISA, facilitating Reward’s entry into new markets and unlocking growth opportunities.</li><li><b>Platform Design:</b> I led the conceptualization and development of the Global Merchant Marketplace (GMM) platform, a sophisticated API-based loyalty solution. My strategic vision and meticulous approach ensured the platform’s scalability, adaptability, and seamless integration across diverse banking ecosystems.</li><li><b>Global Service:</b> Anticipating the challenge of servicing a global customer base, I devised and implemented a comprehensive servicing target operating model (TOM). Underpinned by my brainchild, the “Service Hive,” this innovative solution streamlined customer query management, ensuring efficient and effective service delivery worldwide. My innovation extended to API-based servicing, incorporating language considerations and reducing query volumes by 80% through smart resolutions, providing customers with reasons for cashback discrepancies.</li></ol>",
-            "<p class=\"cs-nav\"><a class=\"inline-link\" href=\"case.html?id=service-hive\">Read the Service Hive case study →</a></p>"
+            "<p>Over three consecutive contract extensions, I stepped in as de facto business owner and end-to-end service architect to turn an early concept into Reward’s flagship global loyalty platform, Global Merchant Marketplace (GMM). Operating across internal engineering, commercial, legal, and finance teams alongside external banks and retail partners, I led the shift from bespoke, UK-only deployments to a scalable international product.</p>",
+            "<p><b>Legacy Foundations and Starting Constraints.</b> When I joined, Reward’s model was built around custom, single-market UK implementations with long onboarding cycles, English and GBP-only support, and heavy operational overhead. Expanding internationally meant rethinking not just the technology, but the commercial model, product governance, and operating rhythms required to serve global banks at scale.</p>"
           ]
         },
         {
-          "h": "Rapid Deployment",
-          "p": "My leadership was instrumental in reshaping Reward’s trajectory. I championed the GMM platform, a revolutionary API-based loyalty solution that facilitated seamless engagement between retailers, banks, and consumers. Collaborating with cross-functional teams, I navigated the complexities of product management and architecture, ensuring alignment with organizational goals. My efforts transformed Reward into a major global player and paved the way for strategic partnerships, including one with VISA."
-        },
-        {
-          "h": "Outstanding Results",
+          "h": "Product Leadership and the Golden Thread",
           "p": [
-            "Under my guidance, the GMM platform was successfully deployed at major banks worldwide, including Warba Bank in Kuwait, First Abu Dhabi Bank in the UAE, and Monzo Bank in the UK. My meticulous approach and strategic vision accelerated the onboarding process, driving rapid market penetration and revenue growth. The partnership with VISA further solidified Reward’s position as a key player in the fintech ecosystem, opening new avenues for collaboration and innovation.",
-            "The implementation of the GMM platform yielded impressive results for Reward’s global expansion efforts:",
-            "<ul class=\"cs-list\"><li><b>30% Increase in Customer Engagement:</b> Achieved a 30% increase in customer engagement through targeted retail offers.</li><li><b>15 Million+ Global Customers:</b> Successfully served over 15 million customers worldwide.</li><li><b>80% Reduction in Servicing Queries:</b> Implemented automated solutions resulting in an 80% reduction in servicing queries, enhancing operational efficiency and customer satisfaction.</li><li><b>Real-Time Cashback Processing:</b> Gained a competitive edge through real-time cashback processing, leading to wins over competitors and securing partnerships with major players like Monzo Bank in the UK.</li></ul>",
-            "My leadership and collaborative efforts were instrumental in achieving these remarkable outcomes."
+            "<p><b>Product Function, Discovery and Architecture Governance.</b> Stepping in as de facto business owner and end-to-end service architect, I built the product playbook, scaled product ownership capacity from two to five by November 2021, and helped shift Reward to a six-stage product lifecycle and multi-tenant platform model. I introduced structured discovery, clear decision governance through a Product Architecture Forum, regular stakeholder and leadership communication rhythms, and portfolio-level risk and delivery tracking across platform and servicing roadmaps.</p>",
+            "<p><b>Vision, OKRs and the Golden Thread.</b> Working with executives, I set GMM’s vision to be the platform of choice for retailers and banks globally, tying Reward’s growth, international expansion, and personalisation goals across a two-track feature and scalability roadmap to clear, dated OKRs and redeemed cashback value as the North Star. Every user story was tied to an OKR and mapped back to a company objective, creating a clear golden thread from strategy to execution—moving from custom builds to configuration-driven multi-tenancy cut bank onboarding from 6 months to 10 weeks, while surfacing transaction non-match reasons reduced missing-cashback queries by 80%.</p>"
           ]
         },
         {
-          "h": "Conclusion",
-          "p": "My journey from a directive to find a solution to spearheading the discovery, development, and global scaling of the GMM platform exemplifies the transformative power of effective leadership and collaboration. Through my efforts, Reward transitioned from a bespoke solution provider to a major global player, forming strategic partnerships and driving significant growth. My role serves as a testament to the impact of visionary leadership and proactive initiative in reshaping industries and driving innovation on a global scale."
+          "h": "Platform Architecture and Commercial Design",
+          "p": [
+            "<p><b>Multi-Tenant Architecture and Commercial Foundations.</b> Rather than letting early deployments become one-off custom builds, I shaped GMM into a multi-tenant, API-first platform with standardised interfaces, bank adapters, configurable rules, and reusable matching and reporting services. Working across commercial, legal, finance, and engineering—without a pre-existing business team—I turned contract terms into system logic, non-functional baselines, and service levels, while running sprint-level P&Ls that accounted for both core delivery and shared resources across the wider organisation.</p>",
+            "<p><b>Commercial Rules, Currency, Refunds and Invoicing.</b> To enable cross-border offers without unnecessary third-party APIs like XE, I derived the exchange rate directly from the transaction's spend conversion to calculate cashback in the customer's home currency. Across commercial agreements, settlements, invoicing, and refunds, I defined clear system rules, liability boundaries, and deterministic return logic—alongside sprint-level P&Ls and shared-resource costing across the wider organisation.</p>",
+            "<p><b>Scaling for Tier-1 Banks and Real-Time Cashback.</b> To support multi-million-customer banks like First Abu Dhabi Bank and Monzo alongside regional and global expansion, I shaped GMM around a multi-region AWS serverless architecture, performance baselining, and real-time reward events. Rather than storing personal customer data or customer contact details on Reward's platform, I kept PII and PCI boundaries clean—passing real-time reward outcomes to partner banks to send notifications and deliver sub-15-second reward alerts at scale.</p>"
+          ]
         },
         {
-          "h": "Also",
+          "h": "Partnerships and Servicing",
           "p": [
-            "<ul class=\"cs-list\"><li>Aligning with the industry trends, differentiated the product through real-time cashback and SDK, securing a competitive victory for a major UK digital bank, Monzo.</li><li>Created an onboarding plan that streamlined the process, reducing time-to-market from 6 months to 10 weeks.</li></ul>",
-            "In 2026, Rezolve Ai acquired Reward for US$230 million. <a class=\"inline-link\" href=\"https://rezolve.com/press-releases/rezolve-ai-plc-expands-core-ai-commerce-platform-with-acquisition-of-reward-loyalty-uk-limited/\" target=\"_blank\" rel=\"noopener\">Read the press release ↗</a>"
+            "<p><b>Differentiation, SDK Documentation and Global Partnerships.</b> I differentiated GMM through real-time cashback and a comprehensive developer documentation suite—functioning as our practical SDK—that gave banks and partners clear integration, data, and service-level specifications from the start. That same documentation underpinned our Visa CEMEA partnership across 90 countries, where Visa noted the clarity would ease global compliance, while supporting expansion across 20+ countries and major banks including Warba Bank, First Abu Dhabi Bank, and Monzo.</p>",
+            "<p><b>Servicing and Operational Readiness.</b> To stop support costs from scaling linearly with transaction volume, I mapped end-to-end servicing across banks, retailers, and internal operations—replacing manual handoffs with standardised workflows for missing-cashback queries, disputes, and settlement exceptions. That operational design also established the blueprint for Reward’s dedicated servicing platform, Service Hive (<a class=\"inline-link\" href=\"case.html?id=service-hive\">covered as a separate case study</a>).</p>"
+          ]
+        },
+        {
+          "h": "Impact and Commercial Outcomes",
+          "p": [
+            "<p>Over three consecutive contract extensions, I turned an early concept into Reward’s flagship global loyalty platform—moving the business from bespoke UK builds to a scalable, multi-tenant product supporting tier-1 banks, global partnerships like Visa, and expansion across more than 20 countries. By pairing clear product governance and commercial rigour with pragmatic architectural choices, I left behind a repeatable operating model, a stronger product function, and a platform built for global scale—foundations that helped position Reward for its <a class=\"inline-link\" href=\"https://www.fintechfutures.com/m-a/rezolve-ai-buys-reward-for-230m\" target=\"_blank\" rel=\"noopener noreferrer\">$230 million all-cash acquisition by Rezolve AI</a> in February 2026.</p>"
+          ]
+        },
+        {
+          "h": "Media coverage",
+          "p": [
+            "<ul class=\"cs-list\"><li><b>Acquisition Announcement:</b> <a class=\"inline-link\" href=\"https://rezolve.com/investors/news-release/rezolve-ai-plc-expands-core-ai-commerce-platform-with-acquisition-of-reward-loyalty-uk-limited/\" target=\"_blank\" rel=\"noopener noreferrer\">Rezolve AI Acquires Reward Loyalty in $230M Deal</a></li><li><b>Industry Coverage:</b> <a class=\"inline-link\" href=\"https://www.fintechfutures.com/m-a/rezolve-ai-buys-reward-for-230m\" target=\"_blank\" rel=\"noopener noreferrer\">FinTech Futures: Rezolve AI Buys Reward for $230m</a></li><li><b>VISA Partnership:</b> <a class=\"inline-link\" href=\"https://www.youtube.com/watch?v=Ti2_OIlLBuE\" target=\"_blank\" rel=\"noopener noreferrer\">VISA and Reward GMM</a></li></ul>"
           ]
         }
       ],
@@ -312,7 +317,7 @@ window.SITE = {
         ]
       ],
       "storyIcons": {
-        "Executive summary": "flag",
+        "Executive Summary": "flag",
         "Current situation": "compass",
         "Product vision": "star",
         "Key decisions": "layers",
@@ -324,12 +329,9 @@ window.SITE = {
       "role": "Senior Product Manager",
       "story": [
         {
-          "h": "Executive summary",
+          "h": "Executive Summary",
           "p": [
-            "We currently provide first and second line cardholder support through multiple channels, with multiple tools, and bank-specific processes. This is resource-intensive, inefficient, not easily scalable, and creates an environment where consistently meeting and monitoring SLAs is a challenge.",
-            "Our vision is to create a centralised, API-driven, cross-product servicing solution where all third line support is managed in a single tool, as part of a service oriented design, with efficiencies being driven by standardised processes, tooling and workflows.",
-            "The first phase of the roadmap will deliver a high impact, highly automated solution for the investigation and resolution of Missing Transaction Claims submitted by GMM cardholders. This will bridge the most urgent gap in our servicing capabilities.",
-            "Subsequent phases will build out the remaining servicing journeys, to be implemented with standard API integrations, for new and existing banks."
+            "<p>As I led Reward’s global expansion through the <a class=\"inline-link\" href=\"case.html?id=reward-gmm\">Global Merchant Marketplace (GMM)</a>, cardholder servicing was already on the roadmap—but the real challenge went far beyond building another product. Support was split across disconnected teams, bank-specific processes, and manual tools that could never scale to serve millions of international cardholders. I brought those fragmented operational and technical groups together behind a single vision and operating model, delivering Service Hive: a centralised, API-driven servicing platform built for global banking clients. By standardising internal workflows and embedding automated resolutions directly into partner bank channels, Service Hive cut cardholder queries by 80%, delivered over £150K in annual operational savings per bank partnership, and turned servicing into a new revenue stream.</p>"
           ]
         },
         {
@@ -420,7 +422,7 @@ window.SITE = {
           "quote generation"
         ],
         [
-          "~$140",
+          "$140",
           "annual AWS infrastructure cost"
         ]
       ],
@@ -459,7 +461,7 @@ window.SITE = {
           "from zero to launch"
         ],
         [
-          "~$140",
+          "$140",
           "a year to run on AWS"
         ]
       ],
@@ -732,7 +734,7 @@ window.SITE = {
       ],
       "summary": "I led product ownership across three teams on the modernisation of OLCS, Ireland’s national platform for school staff appointments, leave and substitute claims.",
       "metric": [
-        "~400,000",
+        "400,000",
         "hours saved annually"
       ],
       "layout": "v2",
@@ -740,11 +742,11 @@ window.SITE = {
       "logo": "assets/logos/ey-supplied-v001.webp",
       "heroStats": [
         [
-          "~5 → 30",
+          "5 → 30",
           "story points per sprint"
         ],
         [
-          "~400,000",
+          "400,000",
           "hours saved annually"
         ]
       ],
@@ -760,6 +762,10 @@ window.SITE = {
         [
           "Live",
           "February 2026"
+        ],
+        [
+          "33% → 72%",
+          "delivery predictability"
         ]
       ],
       "partnersLabel": "Client & partner",
@@ -774,77 +780,54 @@ window.SITE = {
         ]
       ],
       "storyIcons": {
-        "Context": "flag",
-        "The business challenge": "compass",
-        "Established a repeatable path from policy to delivery": "kanban",
-        "Improved delivery flow and executive decision-making": "people",
-        "Simplified workflows and strengthened payroll accuracy": "shield",
-        "Key improvements": "plus",
-        "Results and leadership impact": "chart",
-        "Strategic insights": "compass",
-        "Lessons learned": "star"
+              "Context and stakes": "flag",
+              "Diagnosis and constraints": "compass",
+              "What I built and changed": "kanban",
+              "Outcomes": "chart",
+              "What I learned": "star"
       },
       "role": "Product ownership across three delivery teams",
       "story": [
-        {
-          "h": "Context",
-          "p": [
-            "I led product ownership across three teams on the modernisation of OLCS, Ireland’s national platform for school staff appointments, leave and substitute claims. Serving 90,000+ teachers, approximately 4,000 primary and post-primary schools and 20,000+ school users, the platform supports workflows that feed directly into payroll.",
-            "OLCS 2.0 was a risk-driven rebuild of a business-critical public-sector system, not a feature project.",
-            "The scale explains the stakes. The system held 7.6 million claims, 1.4 million leave records, 403,000 appointments and 181,000 staff records. All of it flows into teacher and SNA payroll. An error here isn’t a UI bug. It’s someone paid the wrong amount.",
-            "Working with Department of Education stakeholders and delivery partners, I translated undocumented business logic into clear requirements, strengthened delivery practices and simplified operational workflows. The programme went live in February 2026."
-          ]
-        },
-        {
-          "h": "The business challenge",
-          "p": [
-            "OLCS modernisation required reconstructing business rules spread across government circulars, legacy code and the knowledge of experienced staff. Incomplete requirements and fragmented delivery created dependencies, rework and uncertainty. Errors in appointments or leave claims could carry through to payroll, affecting schools and staff.",
-            "The hardest problems were not technical. They were about knowledge: what the old system actually did, and whether that was right. In January 2024 the programme went RED, and the stated causes were almost entirely requirements problems.",
-            "The programme needed a consistent way to establish the correct business behaviour, prepare work for development and coordinate delivery across teams."
-          ]
-        },
-        {
-          "h": "Established a repeatable path from policy to delivery",
-          "p": "I introduced a structured requirements pipeline combining stakeholder workshops, legacy-system testing, journey mapping and prototype reviews. Stories included business rules, exception scenarios, acceptance criteria and API definitions before entering development. I replaced separate front-end and back-end stories with complete user journeys, reducing hand-offs and making outcomes easier to test. Business-rule templates gained adoption across the programme."
-        },
-        {
-          "h": "Improved delivery flow and executive decision-making",
-          "p": "Reporting to the EY Partner, I owned roadmap integrity, risk reporting and executive progress reviews. I overlaid progress, dependencies and risks on story maps, giving stakeholders a shared view of what needed resolving. Using delivery and flow metrics, I secured support for the programme’s transition from Scrum to Kanban. My responsibilities expanded to two additional teams, alongside repeated contract extensions."
-        },
-        {
-          "h": "Simplified workflows and strengthened payroll accuracy",
-          "p": "Across appointments, claims, staff management and related modules, I challenged legacy behaviour and clarified ambiguous rules. Improvements included correcting appointment calculations that forced schools to re-enter data and redesigning orphaned claims so users could attach multiple claims to eligible leave records. I also led analysis of payroll file interfaces and worked with testing teams on end-to-end validation. Role-based access, auditability and data minimisation formed part of the requirements."
-        },
-        {
-          "h": "Key improvements",
-          "p": [
-            "In total I identified and delivered 22 improvements over the legacy system, from input constraints that stop records being rejected downstream to screens that only ask what’s relevant and actions named by their outcome. Together they cut rework for schools, made delivery smoother across the programme and built the Department’s confidence in the new platform.",
-            "<p><b>Orphaned claims, solved without changing business logic.</b> A new idea: a visual display of the leave timeline and the claims available to attach, rather than manually attaching a single claim each time. It eliminated the risk of claims becoming orphaned, and reduced manual work for schools.</p>",
-            "<table class=\"cs-table\"><thead><tr><th>Annual time saving</th><th>Basis</th></tr></thead><tbody><tr><td>Approximately 395,100 hours across schools</td><td>100 hours per school × 3,951 primary and post-primary schools</td></tr><tr><td>1,000 hours within the OLCS team</td><td>Additional annual team saving</td></tr><tr><td>Around 400,000 hours combined</td><td>396,100 hours annually, rounded</td></tr></tbody></table>",
-            "<p class=\"cs-note\">Calculated using 100 hours saved per school annually and the Department of Education’s Education Plan 2025 counts: 3,229 primary and 722 post-primary schools. The OLCS team saving is an additional 1,000 hours per year. <a href=\"https://nabmse.ie/images/education_plan_2025-dey.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">School-count source ↗</a></p>"
-          ]
-        },
-        {
-          "h": "Results and leadership impact",
-          "p": [
-            "Delivery velocity increased from approximately 5 to 30 story points per sprint. At 100 hours saved per school annually across approximately 4,000 schools, the improvements represent around 400,000 hours of annual time savings, including an additional 1,000 hours saved within the OLCS team.",
-            "<ul class=\"cs-list\"><li>80% fewer defects than the parallel team.</li><li>Over half of claim-limit rules were unenforced in the legacy system; all are enforced in OLCS 2.0.</li><li>Led sprint reviews across 3 teams.</li><li>Led UAT across multiple teams.</li><li>Led complex integration of file transfers between payroll and leave system.</li><li>Four major modules delivered: Post-Primary Claims (DR scope), Orphaned Claims, Staff Management, most of the Family Leave catalogue.</li><li>Usability validated by schools in in-person demos.</li><li>Scope grew from one team to three, and my contract was extended several times on measurable impact.</li></ul>",
-            "The engagement demonstrates how I combine technical analysis with product judgment: turning complex policy into buildable requirements, aligning senior stakeholders and leading teams towards measurable service improvements."
-          ]
-        },
-        {
-          "h": "Strategic insights",
-          "p": "<ul class=\"cs-list\"><li><b>In legacy modernisation, the requirement is the risk.</b> OLCS 2.0 went RED because of discovery, not code. When business logic is undocumented, analysis capacity sets delivery speed. Plan and staff it as a critical-path function, not as support to development.</li><li><b>“Like-for-like” is a trap.</b> Legacy behaviour is evidence, not a specification. The claim-limit tests showed that faithfully copying OLCS 1 would have carried payroll errors into a brand-new platform. The right target is legacy behaviour, tested and then ratified by the business.</li><li><b>Visibility earns trust.</b> One consistent voice for the team at fortnightly reviews, and demos of working software, kept Department stakeholders close to the detail. Positive feedback from five in-person school demos on navigation and usability then validated the design choices from outside the programme.</li></ul>"
-        },
-        {
-          "h": "Lessons learned",
-          "p": [
-            "<p><b>What worked, and I’d repeat:</b></p>",
-            "<ul class=\"cs-list\"><li><b>Test the legacy system before writing the story.</b> A structured set of scenarios run through OLCS 1 was worth more than weeks of assumption. It turned “how does it work?” into “here is what it does, and here is where it’s wrong”.</li><li><b>Specify the pattern once, then reuse it.</b> Role matrices, worklist designs and status maps became templates. Every later module started halfway done.</li><li><b>Cut scope with evidence.</b> Pausing unclear work and dropping unused features protected the team’s capacity for what mattered.</li></ul>",
-            "<p><b>What I’d do differently:</b></p>",
-            "<ul class=\"cs-list\"><li><b>Start integration analysis on day one.</b> Map payroll files, status codes and data flows alongside screens, not after them.</li><li><b>Put accessibility into acceptance criteria from the first story.</b> WCAG 2.1 AA and the European Accessibility Act became a formal test plan only in September 2025, so retrofitting cost more than building it in.</li><li><b>Push for measurable objectives early.</b> The programme’s six objectives were qualitative. Targets for release frequency, defect rates and accessibility would have made success easier to evidence.</li></ul>"
-          ]
-        }
+              {
+                      "h": "Context and stakes",
+                      "p": [
+                              "Between March 2024 and February 2026, I led product ownership across three delivery teams on the modernisation of OLCS—Ireland’s national platform for school staff appointments, leave, and substitute claims.",
+                              "Serving 90,000+ teachers, approximately 4,000 primary and post-primary schools, and 20,000+ school users, the platform governs workflows that feed directly into teacher and SNA payroll. OLCS 2.0 was a risk-driven rebuild of critical national infrastructure rather than a routine feature release.",
+                              "The underlying volume defined the stakes: 7.6 million claims, 1.4 million leave records, 403,000 appointments, and 181,000 staff records. In an environment of this scale, a logic defect is not a cosmetic issue—it pays public-sector staff the wrong amount. Working alongside Department of Education stakeholders and engineering partners, I translated undocumented policy into buildable product requirements and took the platform live in February 2026."
+                      ]
+              },
+              {
+                      "h": "Diagnosis and constraints",
+                      "p": [
+                              "When I joined, the programme was recovering from a RED status, driven almost entirely by requirements failures rather than engineering capacity. Critical business rules were fragmented across government circulars, legacy code, and undocumented staff knowledge, causing cross-team dependencies, rework, and stalled delivery.",
+                              "Rebuilding “like-for-like” was a false economy. Reviewing legacy behaviour against current policy showed that key claim-limit rules needed explicit, standardised validation in the new platform. The programme needed a disciplined method to verify legacy behaviour against policy, define unambiguous specifications before coding, and restore predictable flow across teams."
+                      ]
+              },
+              {
+                      "h": "What I built and changed",
+                      "p": [
+                              "<p><b>Established a structured policy-to-delivery pipeline.</b> I replaced ad-hoc requirement gathering with a repeatable discovery workflow combining stakeholder workshops, legacy-system scenario testing, journey mapping, and prototype reviews. Stories entered development only once business rules, exception paths, Gherkin acceptance criteria, and API contracts were explicit. I eliminated split front-end and back-end tickets in favour of end-to-end user journeys, cutting hand-offs and making outcomes directly testable.</p>",
+                              "<p><b>Standardised reusable patterns and risk visibility.</b> I turned role matrices, worklists, and status maps into programme-wide templates so every subsequent module started from a proven baseline. Reporting to the EY Partner, I owned roadmap integrity and executive reviews, overlaying progress, dependencies, and risks onto story maps so leadership could resolve bottlenecks early rather than debate status.</p>",
+                              "<p><b>Strengthened delivery flow and expanded team remit.</b> Using cycle-time, throughput, and rollover data, I aligned leadership on practical flow improvements and team scaling—expanding my remit from one delivery team to three, backed by repeated contract extensions.</p>",
+                              "<p><b>Developed business cases and governance for AI-assisted workflows.</b> Under an Educate, Prevent, Recover framework, I developed the business case and operating model for AI-assisted claim error guidance and exception handling—combining plain-English circular references and human-in-the-loop review with clear governance gates and data-protection controls.</p>",
+                              "<p><b>Re-engineered high-friction workflows and embedded governance.</b> Across Post-Primary Claims, Orphaned Claims, Staff Management, and the Family Leave catalogue, I delivered over 20 targeted improvements over the legacy system:</p><ul class=\"cs-list\"><li><b>Eliminated orphaned claims without altering core policy.</b> I introduced a visual leave-timeline view displaying eligible claims alongside leave records, replacing error-prone single-claim manual attachment.</li><li><b>Prevented downstream data rejections.</b> I corrected cross-sector appointment calculations that previously forced schools to re-enter data, and introduced upfront input validation.</li><li><b>Mapped the payroll integration.</b> I led end-to-end analysis across a multi-feed payroll integration and complex record status lifecycles.</li><li><b>Built governance into the specifications.</b> I baked role-based access, auditability, and data minimisation into core specifications.</li></ul>"
+                      ]
+              },
+              {
+                      "h": "Outcomes",
+                      "p": [
+                              "<p><b>Sustained throughput & engineering quality.</b> With the same core team size, sprint output climbed from 5 to 30 story points and predictability rose from 33% to 72%, while defect rates stayed 80% lower than the parallel team and explicit claim-limit validations went live in production.</p>",
+                              "<p><b>Operational time savings.</b> Eliminating manual workarounds and re-entry delivered an estimated 400,000 hours saved annually across schools and delivery operations, validated through five in-person usability demos with schools:</p>",
+                              "<table class=\"cs-table\"><thead><tr><th>Annual time saving</th><th>Basis</th></tr></thead><tbody><tr><td>395,100 hours across schools</td><td>100 hours saved/year × 3,951 primary and post-primary schools (Education Plan 2025: 3,229 primary, 722 post-primary)</td></tr><tr><td>1,000 hours within the OLCS team</td><td>Direct internal operational time saved annually</td></tr><tr><td>400,000 hours combined</td><td>Reported across school administration and programme delivery</td></tr></tbody></table>",
+                              "<p class=\"cs-note\">Calculated using 100 hours saved per school annually and the Department of Education’s Education Plan 2025 counts: 3,229 primary and 722 post-primary schools. The OLCS team saving is an additional 1,000 hours per year. <a class=\"inline-link\" href=\"https://nabmse.ie/images/education_plan_2025-dey.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">School-count source ↗</a></p>"
+                      ]
+              },
+              {
+                      "h": "What I learned",
+                      "p": [
+                              "<ul class=\"cs-list\"><li><b>Adapt the delivery method to the shape of the work.</b> When the EY Partner asked how to improve flow after a year of two-week sprints, I analysed sprint commitment, completion, and rollover data rather than guessing.<br>Teams were already pulling stories mid-sprint around design and infrastructure dependencies, the work followed a repeatable rule-driven cycle across leave types, backlog readiness was continuous, and formal UAT sat at phase-end rather than per sprint. I presented a pros-and-cons option paper to the Partner, tech leads, and test leads and moved the programme to Kanban with explicit WIP limits, improving predictability across the board.</li><li><b>Treat legacy behaviour as evidence, not specification.</b> Empirical testing against OLCS 1.0 replaced weeks of assumption—clarifying how the current service behaved and where policy had evolved before a single story was written.</li><li><b>Specify the pattern once, then reuse it across modules.</b> Shared templates meant every subsequent module started halfway done—and ensured institutional knowledge lived in repeatable delivery systems rather than individuals’ heads as we scaled across three teams.</li><li><b>Cut scope with evidence.</b> Pausing ambiguous work and dropping low-value features protected engineering capacity for high-impact workflows.</li><li><b>Map integrations and non-functional standards from day one.</b> Analysing payroll file interfaces, status codes, and data flows alongside initial screens—and building accessibility (WCAG 2.1 AA and the European Accessibility Act) into story acceptance criteria from the start—prevents costly downstream rework.</li><li><b>Anchor qualitative goals in measurable targets early.</b> Pairing the programme’s six qualitative objectives with explicit targets for release frequency, defect rates, and accessibility from inception makes progress unmistakable to senior sponsors.</li></ul>"
+                      ]
+              }
       ],
       "quote": {
         "text": "Salman is a product-minded leader who brings clarity to complex problems, unifies teams into a single delivery unit, and sets a high quality bar. He applied this consistently over a large, multi-year modernisation of a system for a large government department in the Republic of Ireland. Salman is an excellent communicator and a real team player. It has been a pleasure working with him over the past 18 months.",
@@ -1069,13 +1052,13 @@ window.SITE = {
       "cases": [
         "olcs"
       ],
-      "highlight": "Product Owner across 3 delivery teams on OLCS — national platform serving 90,000+ teachers, ~4,000 schools, and 20,000+ school users, managing statutory leave and payroll workflows in highly regulated environment.",
+      "highlight": "Product Owner across 3 delivery teams on OLCS — national platform serving 90,000+ teachers, 4,000 schools, and 20,000+ school users, managing statutory leave and payroll workflows in highly regulated environment.",
       "more": [
         "End client: Department of Education, Ireland. Provided Senior Product Owner services as part of the EY Ireland consulting team on OLCS modernisation.",
         "EY is a global leader in assurance, tax, and advisory services, helping clients drive growth and navigate complex challenges.",
         "Reported to EY Partner, owned roadmap integrity, risk reporting, and executive progress reviews for a regulated public-sector transformation.",
         "Converted undocumented legacy logic (policy, tribal knowledge, system behaviour) into structured, testable business rules, accelerating development and testing.",
-        "Increased velocity ~5 to 30 story points by enforcing backlog prioritisation, dependency management, and outcome-focused delivery.",
+        "Increased velocity 5 to 30 story points by enforcing backlog prioritisation, dependency management, and outcome-focused delivery.",
         "Introduced risk and progress overlay mapping on story maps to expose cross-team dependencies and unblock gridlock; shifted executive discussions from blame-driven to solution-led decisions.",
         "Leveraged flow metrics to influence senior EY and Ministry leadership; secured programme transition from Scrum to Kanban, improving predictability and cycle-time.",
         "Embedded GDPR-by-design controls (RBAC, auditability, data minimisation, encryption safeguards) into requirements; strengthened compliance for high-risk data.",
