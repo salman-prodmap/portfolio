@@ -69,7 +69,7 @@ window.SITE = {
     "title": "Hands-on Product Leader",
     "status": "",
     "resume": "assets/Salman-Abdul-Ghaffar-CV.pdf",
-    "resumeShort": "assets/Salman-Abdul-Ghaffar-Two-Page-CV.pdf",
+    "resumeShort": "assets/Salman-Abdul-Ghaffar-Short-CV.pdf",
     "email": "salman@prodmap.co.uk",
     "links": [
       {

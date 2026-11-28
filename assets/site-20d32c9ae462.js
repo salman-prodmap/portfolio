@@ -164,7 +164,7 @@ window.portfolioHeader = function(S,page){
  return `<div class="header-inner"><a class="identity" href="${prefix}#top" aria-label="Salman Abdul Ghaffar, home"><span class="identity-name">Salman Abdul Ghaffar</span></a><nav aria-label="Main navigation">${links()}</nav><a class="header-contact" href="${prefix}#contact">Contact me ${window.portfolioActionIcon('mail')}</a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button></div><nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>${links()}<a href="${prefix}#contact">Contact</a></nav>`;
 };
 window.portfolioCVDownloads = function(person, className='quiet-link') {
-  return `<details class="cv-downloads"><summary class="${className}">Download CV ${window.portfolioActionIcon('download')}</summary><div class="cv-download-menu"><a href="${person.resumeShort}" download>Two-page CV <small>PDF · Quick overview</small></a><a href="${person.resume}" download>Full CV <small>PDF · Detailed experience</small></a></div></details>`;
+  return `<details class="cv-downloads"><summary class="${className}">Download CV ${window.portfolioActionIcon('download')}</summary><div class="cv-download-menu"><a href="${person.resumeShort}" download>Short CV <small>PDF · Quick overview</small></a><a href="${person.resume}" download>Full CV <small>PDF · Detailed experience</small></a></div></details>`;
 };
 window.portfolioProductPreview = function(kind) {
  const toolbar=title=>`<div class="preview-toolbar"><span class="preview-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><b>${title}</b><span class="preview-avatar" aria-hidden="true">S</span></div>`;
