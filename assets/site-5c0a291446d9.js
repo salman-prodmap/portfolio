@@ -126,7 +126,7 @@ window.portfolioCapabilityMotion = function() {
   return `<span class="capability-motion" role="img" aria-label="${label}"><picture><source media="(max-width:640px)" srcset="assets/capability-map-mobile-comic-neue-regular-v002.webp" width="780" height="704"><img class="capability-motion-static" src="${src}" width="1880" height="1696" alt=""></picture></span>`;
 };
 window.portfolioGmmEcosystem = function() {
- return `<figure class="loyalty-platform-visual"><picture><source media="(max-width:640px)" srcset="assets/loyalty-platform-mobile-approved-390-v002.webp" width="780" height="1178"><img src="assets/loyalty-platform-comic-neue-regular-v003.webp" width="1800" height="1362" alt="Sketch of a loyalty platform: Customer at the top, Bank and Retailer in the middle, and Loyalty Platform below, connected by arrows."></picture></figure>`;
+ return `<figure class="loyalty-platform-visual"><picture><source media="(max-width:640px)" srcset="assets/loyalty-platform-mobile-straight-bold-approved-v004.webp" width="780" height="1178"><img src="assets/loyalty-platform-straight-bold-approved-v004.webp" width="1800" height="1362" alt="Sketch of a loyalty platform: Customer at the top, Bank and Retailer in the middle, and Loyalty Platform below, connected by arrows."></picture></figure>`;
 };
 window.portfolioGmmVisuals = function() {
  const svg=d=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
@@ -651,10 +651,7 @@ window.portfolioHome = function(S) {
      quote, then the story as icon cards (long sections full width) behind "Read the full story". Wording unchanged. */
   function caseHeading(c) {
     return `<div class="case-heading-layout"><div class="case-heading-copy">
-      ${c.label ? `<span class="cs2-label">${c.label}</span>` : ''}
       <h1>${c.title}</h1>
-      <p class="case-role-date">${[c.role,c.year].filter(Boolean).join(' · ')}</p>
-      ${tags(c.tags)}
     </div><div class="case-company-identity">
       ${c.logo ? `<img src="${encodeURI(c.logo)}" alt="">` : ''}
       <b>${c.identityLabel || c.company}</b>
@@ -670,9 +667,9 @@ window.portfolioHome = function(S) {
     // Short sections pair up two per row; a short one without a short neighbour goes full width (no half-empty rows).
     const story = c.story || [];
     const contentsHeadings = {
-      'reward-gmm':['From Concept to Flagship Global Platform','Product Leadership and the Golden Thread','Impact and Commercial Outcomes','Media coverage'],
-      'service-hive':['Current situation','Key decisions','Results','What I learned'],
-      'liberty-equine':['The challenge','Automated rating removed the two-expert bottleneck','Outcomes','What I learned'],
+      'reward-gmm':['From concept to flagship global platform','Product leadership and the golden thread','Impact and commercial outcomes','Media coverage'],
+      'service-hive':['The challenge','Architecture & Smart Resolutions','Outcomes & impact','Reflection'],
+      'liberty-equine':['The challenge','Vision & strategic decisions','Outcomes & impact','Reflection'],
       'copyrite-genuscan':['About the project','From an idea to a product','Results','What I learned'],
       'hr-coc':['The challenge','Key decisions','Outcomes','What I learned'],
       olcs:['Diagnosis and constraints','What I built and changed','Outcomes','What I learned']
@@ -695,30 +692,14 @@ window.portfolioHome = function(S) {
       <div class="wrap">
         <a class="back" href="cases.html">${window.portfolioActionIcon('left')} All case studies</a>
         ${caseHeading(c)}
-        ${c.intro ? `<p class="lede coc-intro">${c.intro}</p>` : ''}
         ${c.heroStats ? `<div class="cs2-hero">${c.heroStats.map(([v, l], index) => `<div><b>${c.id === "hr-coc" ? `<img class="coc-result-icon" src="assets/coc-local/${["annual-capacity", "incremental-releases", "operating-footprint"][index]}.svg" alt="" width="34" height="34">` : ""}${v}</b><p>${l}</p></div>`).join('')}</div>` : ''}
         ${c.facts ? `<div class="cs2-facts">${c.facts.map(([v, l], index) => `<div><b>${c.id === "service-hive" ? `<img class="hive-result-icon" src="assets/service-hive-results/${["handoff", "root-causes", "cardholders", "revenue"][index]}.svg" alt="" width="30" height="30">` : ""}${v}</b><span>${l}</span></div>`).join('')}</div>` : ''}
-        ${c.partners ? `
-        <div class="cs2-partners">
-          <span class="cs2-label">${c.partnersLabel || 'Partners'}</span>
-          <div class="cs2-plist">${c.partners.map(([n, logo]) => `<div class="pp">${logo ? `<img src="${encodeURI(logo)}" alt="">` : `<i>${n.slice(0, 2)}</i>`}<b>${n}</b></div>`).join('')}</div>
-        </div>` : ''}
-        ${c.recognition ? `
-        <div class="cs2-partners">
-          <span class="cs2-label">Recognition</span>
-          <div class="cs2-plist">${c.recognition.map(r => `<div class="pp"><i class="rec">${icon('star')}</i><b>${r}</b></div>`).join('')}</div>
-        </div>` : ''}
-        ${quotes.length ? quotes.slice(0, 1).map(q => `
-        <figure class="cs2-quote">
-          <blockquote>“${q.text}”</blockquote>
-          <figcaption><b>${q.name}</b> · ${q.role}${q.source ? ` · <small>${q.source}</small>` : ''}</figcaption>
-        </figure>`).join('') : ''}
       </div>
     </section>
     <section class="cs2-story-sec ${caseClass}">
       <div class="wrap">
         <div class="cs2-story-head">
-          <h2>${c.id === 'reward-gmm' ? 'From Concept to Flagship Global Platform' : c.id === 'olcs' ? 'From complex policy to a clearer service' : c.id === 'liberty-equine' ? 'From manual underwriting to a broker product' : c.id === 'service-hive' ? 'From fragmented support to global servicing' : c.id === 'hr-coc' ? 'From manual tracking to intelligent automation' : c.id === 'copyrite-genuscan' ? 'From an idea to customer rollout' : 'The full story'}</h2>
+          <h2>${c.id === 'reward-gmm' ? 'From concept to flagship global platform' : c.id === 'olcs' ? 'From complex policy to a clearer service' : c.id === 'liberty-equine' ? 'From manual underwriting to a broker product' : c.id === 'service-hive' ? 'From fragmented support to global servicing' : c.id === 'hr-coc' ? 'From manual tracking to intelligent automation' : c.id === 'copyrite-genuscan' ? 'From an idea to customer rollout' : 'The full story'}</h2>
           ${!editorialClass?`<button type="button" class="cs2-toggle" aria-expanded="true" aria-controls="cs2-story">
             <span class="lbl-more">Read the full story</span><span class="lbl-less">Hide the full story</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
@@ -731,13 +712,25 @@ window.portfolioHome = function(S) {
                 <span class="cs2-ic">${icon((c.storyIcons || {})[b.h] || 'doc')}</span>
                 ${c.id === 'reward-gmm' && k === 0 ? '' : `<h3>${b.h}</h3>`}
                 ${blockText(b)}
-              </article>${c.id === 'service-hive' && b.h === 'Product vision' ? `<figure class="service-hive-team-visual"><picture><source media="(max-width:640px)" srcset="assets/service-hive-team-mobile-approved-v001.png" width="780" height="634"><img src="assets/service-hive-team-comic-neue-light-approved-v002.webp" width="1700" height="1162" alt="Service Hive brings together business operations, product owners, architects, product designers and engineers." loading="lazy"></picture></figure>` : ''}${c.id === 'reward-gmm' && b.h === 'From Concept to Flagship Global Platform' ? `<div class="gmm-story-visual"><div class="gmm-visual-heading"><p class="section-label">The loyalty platform</p><h2>Connecting retailers, banks and consumers.</h2></div>${window.portfolioGmmEcosystem()}</div>` : ''}${c.id === 'reward-gmm' && b.h === 'Platform Architecture and Commercial Design' ? window.portfolioGmmVisuals() : ''}`).join('')}
+              </article>${c.id === 'service-hive' && b.h === 'Vision & operating model' ? `<figure class="service-hive-team-visual"><picture><source media="(max-width:640px)" srcset="assets/service-hive-team-mobile-colour-approved-v003.webp" width="780" height="634"><img src="assets/service-hive-team-colour-approved-v003.webp" width="1700" height="1162" alt="Service Hive brings together business operations, product owners, architects, product designers and engineers." loading="lazy"></picture></figure>` : ''}${c.id === 'reward-gmm' && b.h === 'From concept to flagship global platform' ? `<div class="gmm-story-visual"><div class="gmm-visual-heading"><p class="section-label">The loyalty platform</p><h2>Connecting retailers, banks and consumers.</h2></div>${window.portfolioGmmEcosystem()}</div>` : ''}${c.id === 'reward-gmm' && b.h === 'Platform architecture and commercial design' ? window.portfolioGmmVisuals() : ''}`).join('')}
           </div>
-          ${quotes.slice(1).map(q => `
+          ${quotes.length || c.partners || c.recognition ? `<div class="cs2-endorse">
+          ${quotes.map(q => `
           <figure class="cs2-quote">
             <blockquote>“${q.text}”</blockquote>
             <figcaption><b>${q.name}</b> · ${q.role}${q.source ? ` · <small>${q.source}</small>` : ''}</figcaption>
           </figure>`).join('')}
+          ${c.partners ? `
+          <div class="cs2-partners">
+            <span class="cs2-label">${c.partnersLabel || 'Partners'}</span>
+            <div class="cs2-plist">${c.partners.map(([n, logo]) => `<div class="pp">${logo ? `<img src="${encodeURI(logo)}" alt="">` : `<i>${n.slice(0, 2)}</i>`}<b>${n}</b></div>`).join('')}</div>
+          </div>` : ''}
+          ${c.recognition ? `
+          <div class="cs2-partners">
+            <span class="cs2-label">Recognition</span>
+            <div class="cs2-plist">${c.recognition.map(r => `<div class="pp"><i class="rec">${icon('star')}</i><b>${r}</b></div>`).join('')}</div>
+          </div>` : ''}
+          </div>` : ''}
         </div></div>
       </div>
     </section>

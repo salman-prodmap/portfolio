@@ -128,7 +128,7 @@ window.SITE = {
       "id": "reward-gmm",
       "short": "Global Merchant Marketplace",
       "featured": true,
-      "title": "Building a Global, Multi-Tenant B2B2C Loyalty Platform for Tier-1 Banks and Retailers",
+      "title": "Building a global, multi-tenant B2B2C loyalty platform for tier-1 banks and retailers",
       "company": "Reward Insights",
       "year": "2021–2023",
       "tags": [
@@ -192,11 +192,11 @@ window.SITE = {
         ]
       ],
       "storyIcons": {
-        "From Concept to Flagship Global Platform": "flag",
-        "Product Leadership and the Golden Thread": "compass",
-        "Platform Architecture and Commercial Design": "layers",
-        "Partnerships and Servicing": "people",
-        "Impact and Commercial Outcomes": "chart",
+        "From concept to flagship global platform": "flag",
+        "Product leadership and the golden thread": "compass",
+        "Platform architecture and commercial design": "layers",
+        "Partnerships and servicing": "people",
+        "Impact and commercial outcomes": "chart",
         "Media coverage": "star"
       },
       "role": "Senior Product Manager & Architecture Lead",
@@ -220,36 +220,36 @@ window.SITE = {
       ],
       "story": [
         {
-          "h": "From Concept to Flagship Global Platform",
+          "h": "From concept to flagship global platform",
           "p": [
             "<p>Over three consecutive contract extensions, I stepped in as de facto business owner and end-to-end service architect to turn an early concept into Reward’s flagship global loyalty platform, Global Merchant Marketplace (GMM). Operating across internal engineering, commercial, legal, and finance teams alongside external banks and retail partners, I led the shift from bespoke, UK-only deployments to a scalable international product.</p>",
-            "<p><b>Legacy Foundations and Starting Constraints.</b> When I joined, Reward’s model was built around custom, single-market UK implementations with long onboarding cycles, English and GBP-only support, and heavy operational overhead. Expanding internationally meant rethinking not just the technology, but the commercial model, product governance, and operating rhythms required to serve global banks at scale.</p>"
+            "<p><b>Legacy foundations and starting constraints.</b> When I joined, Reward’s model was built around custom, single-market UK implementations with long onboarding cycles, English and GBP-only support, and heavy operational overhead. Expanding internationally meant rethinking not just the technology, but the commercial model, product governance, and operating rhythms required to serve global banks at scale.</p>"
           ]
         },
         {
-          "h": "Product Leadership and the Golden Thread",
+          "h": "Product leadership and the golden thread",
           "p": [
-            "<p><b>Product Function, Discovery and Architecture Governance.</b> Stepping in as de facto business owner and end-to-end service architect, I built the product playbook, scaled product ownership capacity from two to five by November 2021, and helped shift Reward to a six-stage product lifecycle and multi-tenant platform model. I introduced structured discovery, clear decision governance through a Product Architecture Forum, regular stakeholder and leadership communication rhythms, and portfolio-level risk and delivery tracking across platform and servicing roadmaps.</p>",
-            "<p><b>Vision, OKRs and the Golden Thread.</b> Working with executives, I set GMM’s vision to be the platform of choice for retailers and banks globally, tying Reward’s growth, international expansion, and personalisation goals across a two-track feature and scalability roadmap to clear, dated OKRs and redeemed cashback value as the North Star. Every user story was tied to an OKR and mapped back to a company objective, creating a clear golden thread from strategy to execution—moving from custom builds to configuration-driven multi-tenancy cut bank onboarding from 6 months to 10 weeks, while surfacing transaction non-match reasons reduced missing-cashback queries by 80%.</p>"
+            "<p><b>Product function, discovery and architecture governance.</b> Stepping in as de facto business owner and end-to-end service architect, I built the product playbook, scaled product ownership capacity from two to five by November 2021, and helped shift Reward to a six-stage product lifecycle and multi-tenant platform model. I introduced structured discovery, clear decision governance through a Product Architecture Forum, regular stakeholder and leadership communication rhythms, and portfolio-level risk and delivery tracking across platform and servicing roadmaps.</p>",
+            "<p><b>Vision, OKRs and the golden thread.</b> Working with executives, I set GMM’s vision to be the platform of choice for retailers and banks globally, tying Reward’s growth, international expansion, and personalisation goals across a two-track feature and scalability roadmap to clear, dated OKRs and redeemed cashback value as the North Star. Every user story was tied to an OKR and mapped back to a company objective, creating a clear golden thread from strategy to execution—moving from custom builds to configuration-driven multi-tenancy cut bank onboarding from 6 months to 10 weeks, while surfacing transaction non-match reasons reduced missing-cashback queries by 80%.</p>"
           ]
         },
         {
-          "h": "Platform Architecture and Commercial Design",
+          "h": "Platform architecture and commercial design",
           "p": [
-            "<p><b>Multi-Tenant Architecture and Commercial Foundations.</b> Rather than letting early deployments become one-off custom builds, I shaped GMM into a multi-tenant, API-first platform with standardised interfaces, bank adapters, configurable rules, and reusable matching and reporting services. Working across commercial, legal, finance, and engineering—without a pre-existing business team—I turned contract terms into system logic, non-functional baselines, and service levels, while running sprint-level P&Ls that accounted for both core delivery and shared resources across the wider organisation.</p>",
-            "<p><b>Commercial Rules, Currency, Refunds and Invoicing.</b> To enable cross-border offers without unnecessary third-party APIs like XE, I derived the exchange rate directly from the transaction's spend conversion to calculate cashback in the customer's home currency. Across commercial agreements, settlements, invoicing, and refunds, I defined clear system rules, liability boundaries, and deterministic return logic—alongside sprint-level P&Ls and shared-resource costing across the wider organisation.</p>",
-            "<p><b>Scaling for Tier-1 Banks and Real-Time Cashback.</b> To support multi-million-customer banks like First Abu Dhabi Bank and Monzo alongside regional and global expansion, I shaped GMM around a multi-region AWS serverless architecture, performance baselining, and real-time reward events. Rather than storing personal customer data or customer contact details on Reward's platform, I kept PII and PCI boundaries clean—passing real-time reward outcomes to partner banks to send notifications and deliver sub-15-second reward alerts at scale.</p>"
+            "<p><b>Multi-tenant architecture and commercial foundations.</b> Rather than letting early deployments become one-off custom builds, I shaped GMM into a multi-tenant, API-first platform with standardised interfaces, bank adapters, configurable rules, and reusable matching and reporting services. Working across commercial, legal, finance, and engineering—without a pre-existing business team—I turned contract terms into system logic, non-functional baselines, and service levels, while running sprint-level P&Ls that accounted for both core delivery and shared resources across the wider organisation.</p>",
+            "<p><b>Commercial rules, currency, refunds and invoicing.</b> To enable cross-border offers without unnecessary third-party APIs like XE, I derived the exchange rate directly from the transaction's spend conversion to calculate cashback in the customer's home currency. Across commercial agreements, settlements, invoicing, and refunds, I defined clear system rules, liability boundaries, and deterministic return logic—alongside sprint-level P&Ls and shared-resource costing across the wider organisation.</p>",
+            "<p><b>Scaling for tier-1 banks and real-time cashback.</b> To support multi-million-customer banks like First Abu Dhabi Bank and Monzo alongside regional and global expansion, I shaped GMM around a multi-region AWS serverless architecture, performance baselining, and real-time reward events. Rather than storing personal customer data or customer contact details on Reward's platform, I kept PII and PCI boundaries clean—passing real-time reward outcomes to partner banks to send notifications and deliver sub-15-second reward alerts at scale.</p>"
           ]
         },
         {
-          "h": "Partnerships and Servicing",
+          "h": "Partnerships and servicing",
           "p": [
-            "<p><b>Differentiation, SDK Documentation and Global Partnerships.</b> I differentiated GMM through real-time cashback and a comprehensive developer documentation suite—functioning as our practical SDK—that gave banks and partners clear integration, data, and service-level specifications from the start. That same documentation underpinned our Visa CEMEA partnership across 90 countries, where Visa noted the clarity would ease global compliance, while supporting expansion across 20+ countries and major banks including Warba Bank, First Abu Dhabi Bank, and Monzo.</p>",
-            "<p><b>Servicing and Operational Readiness.</b> To stop support costs from scaling linearly with transaction volume, I mapped end-to-end servicing across banks, retailers, and internal operations—replacing manual handoffs with standardised workflows for missing-cashback queries, disputes, and settlement exceptions. That operational design also established the blueprint for Reward’s dedicated servicing platform, Service Hive (<a class=\"inline-link\" href=\"case.html?id=service-hive\">covered as a separate case study</a>).</p>"
+            "<p><b>Differentiation, SDK documentation and global partnerships.</b> I differentiated GMM through real-time cashback and a comprehensive developer documentation suite—functioning as our practical SDK—that gave banks and partners clear integration, data, and service-level specifications from the start. That same documentation underpinned our Visa CEMEA partnership across 90 countries, where Visa noted the clarity would ease global compliance, while supporting expansion across 20+ countries and major banks including Warba Bank, First Abu Dhabi Bank, and Monzo.</p>",
+            "<p><b>Servicing and operational readiness.</b> To stop support costs from scaling linearly with transaction volume, I mapped end-to-end servicing across banks, retailers, and internal operations—replacing manual handoffs with standardised workflows for missing-cashback queries, disputes, and settlement exceptions. That operational design also established the blueprint for Reward’s dedicated servicing platform, Service Hive (<a class=\"inline-link\" href=\"case.html?id=service-hive\">covered as a separate case study</a>).</p>"
           ]
         },
         {
-          "h": "Impact and Commercial Outcomes",
+          "h": "Impact and commercial outcomes",
           "p": [
             "<p>Over three consecutive contract extensions, I turned an early concept into Reward’s flagship global loyalty platform—moving the business from bespoke UK builds to a scalable, multi-tenant product supporting tier-1 banks, global partnerships like Visa, and expansion across more than 20 countries. By pairing clear product governance and commercial rigour with pragmatic architectural choices, I left behind a repeatable operating model, a stronger product function, and a platform built for global scale—foundations that helped position Reward for its <a class=\"inline-link\" href=\"https://www.fintechfutures.com/m-a/rezolve-ai-buys-reward-for-230m\" target=\"_blank\" rel=\"noopener noreferrer\">$230 million all-cash acquisition by Rezolve AI</a> in February 2026.</p>"
           ]
@@ -257,7 +257,7 @@ window.SITE = {
         {
           "h": "Media coverage",
           "p": [
-            "<ul class=\"cs-list\"><li><b>Acquisition Announcement:</b> <a class=\"inline-link\" href=\"https://rezolve.com/investors/news-release/rezolve-ai-plc-expands-core-ai-commerce-platform-with-acquisition-of-reward-loyalty-uk-limited/\" target=\"_blank\" rel=\"noopener noreferrer\">Rezolve AI Acquires Reward Loyalty in $230M Deal</a></li><li><b>Industry Coverage:</b> <a class=\"inline-link\" href=\"https://www.fintechfutures.com/m-a/rezolve-ai-buys-reward-for-230m\" target=\"_blank\" rel=\"noopener noreferrer\">FinTech Futures: Rezolve AI Buys Reward for $230m</a></li><li><b>VISA Partnership:</b> <a class=\"inline-link\" href=\"https://www.youtube.com/watch?v=Ti2_OIlLBuE\" target=\"_blank\" rel=\"noopener noreferrer\">VISA and Reward GMM</a></li></ul>"
+            "<ul class=\"cs-list\"><li><b>Acquisition announcement:</b> <a class=\"inline-link\" href=\"https://rezolve.com/investors/news-release/rezolve-ai-plc-expands-core-ai-commerce-platform-with-acquisition-of-reward-loyalty-uk-limited/\" target=\"_blank\" rel=\"noopener noreferrer\">Rezolve AI Acquires Reward Loyalty in $230M Deal</a></li><li><b>Industry coverage:</b> <a class=\"inline-link\" href=\"https://www.fintechfutures.com/m-a/rezolve-ai-buys-reward-for-230m\" target=\"_blank\" rel=\"noopener noreferrer\">FinTech Futures: Rezolve AI Buys Reward for $230m</a></li><li><b>VISA partnership:</b> <a class=\"inline-link\" href=\"https://www.youtube.com/watch?v=Ti2_OIlLBuE\" target=\"_blank\" rel=\"noopener noreferrer\">VISA and Reward GMM</a></li></ul>"
           ]
         }
       ],
@@ -317,71 +317,50 @@ window.SITE = {
         ]
       ],
       "storyIcons": {
-        "Executive Summary": "flag",
-        "Vision & Operating Model": "people",
-        "Current situation": "compass",
-        "Product vision": "star",
-        "Key decisions": "layers",
-        "Phased roadmap": "bolt",
-        "Smart resolutions": "antenna",
-        "Results": "chart",
-        "What I learned": "star"
+        "Executive summary": "flag",
+        "The challenge": "compass",
+        "Vision & operating model": "people",
+        "Architecture & Smart Resolutions": "layers",
+        "Outcomes & impact": "chart",
+        "Reflection": "star"
       },
       "role": "Senior Product Manager",
       "story": [
         {
-          "h": "Executive Summary",
+          "h": "Executive summary",
           "p": [
             "<p>As I led Reward’s global expansion through the <a class=\"inline-link\" href=\"case.html?id=reward-gmm\">Global Merchant Marketplace (GMM)</a>, cardholder servicing was already on the roadmap—but the real challenge went far beyond building another product. Support was split across disconnected teams, bank-specific processes, and manual tools that could never scale to serve millions of international cardholders. I brought those fragmented operational and technical groups together behind a single vision and operating model, delivering Service Hive: a centralised, API-driven servicing platform built for global banking clients. By standardising internal workflows and embedding automated resolutions directly into partner bank channels, Service Hive cut cardholder queries by 80%, delivered over £150K in annual operational savings per bank partnership, and turned servicing into a new revenue stream.</p>"
           ]
         },
         {
-          "h": "Vision & Operating Model",
-          "p": "Solving the problem meant building an organisational capability, not just software. Inspired by how a hive operates—distinct roles working in tight coordination toward a shared goal—I brought business operations, product owners, architects, product designers, and engineers together into a single cross-functional community, Service Hive, aligned around a unified Target Operating Model. Rather than continuing to maintain bespoke, bank-specific portals, we committed to one centralised, API-driven platform integrated with Reward’s core content management system and external banking channels. The model shifted servicing from reactive ticket handling to anticipatory support, establishing standardised workflows and clear accountability measured directly against realised operational efficiency."
-        },
-        {
-          "h": "Current situation",
+          "h": "The challenge",
           "p": [
-            "Every quarter, thousands of queries and missing-transaction claims, 30–40% of them passed between departments, and weeks of operations effort spent on handling and reporting.",
-            "<ul class=\"cs-list\"><li><b>Disjointed Communication Channels.</b> Currently, our servicing portal is not centralized. Having multiple publisher portals is not sustainable for future.</li><li><b>Manual Workflows.</b> Interdepartmental workflow is currently manual. There is no task assignment or note taking capability, resulting in query management via emails.</li><li><b>Multiple Support Case Management Tools.</b> Excel spreadsheets and JIRA are used to manage the queries.</li><li><b>Inefficient Reporting.</b> We lack a consistent reporting solution, and we compile reports from multiple sources and departments, including Tech, Finance, and Marketing.</li></ul>",
-            "Customer query categories are not defined. Categories are not same across the publishers. Some categories can refer to multiple meanings. No consistent definitions in the system. Impacts clarity of reporting across stakeholder groups.",
-            "Root cause of 87% of missing cashback claims: third party transactions (39%), in-store transactions made for an online offer, online transactions made for an in-store offer, offer expired, ineligible card, no offer.",
-            "New API-based rollouts would add millions of cardholders, with query volumes possibly 2–4× today’s."
+            "Reward’s legacy servicing model had evolved around bespoke UK banking partnerships and was never designed for global scale. As new API-based rollouts prepared to onboard millions of international cardholders, query volumes were projected to grow 2–4×—exposing four structural bottlenecks:",
+            "<ul class=\"cs-list\"><li><b>Disjointed communication channels.</b> Servicing ran across separate, bank-specific portals—an approach that could not scale to support a growing portfolio of global partners.</li><li><b>Manual workflows.</b> Without shared task assignment or case history, interdepartmental handoffs relied on email, leaving 30–40% of queries bouncing between teams.</li><li><b>Fragmented case management.</b> Operations tracked cardholder issues across disconnected tools such as spreadsheets and JIRA, creating duplication and slowing resolution times.</li><li><b>Inconsistent reporting.</b> With no standardised query taxonomy or single source of truth, performance reports were compiled manually across departments—obscuring SLA visibility for leadership and banking clients.</li></ul>",
+            "Root-cause analysis also revealed a clear strategic opportunity: 87% of missing-cashback claims stemmed from predictable eligibility mismatches, meaning operations teams were absorbing heavy manual effort for issues that could be answered automatically."
           ]
         },
         {
-          "h": "Product vision",
+          "h": "Vision & operating model",
           "p": [
-            "<p class=\"cs-source\">“To build a world-class & scalable, service experience that leverages cutting-edge technology, data analytics, and human expertise to provide anticipatory support, creating unparalleled query resolution via our platform.”</p>",
-            "At the heart of the servicing Hive is a community consisting of Business operations, product owners, architects, product designers and engineers. Hive will foster the culture of innovation through delivering state of the art solutions. Scaling at the global level will require great efficiencies, both in terms of technology and processes. The success of Hive will be measured against the realized efficiencies."
+            "<p><b>Vision:</b> To set the global standard for anticipatory cardholder servicing.</p>",
+            "Solving the problem meant building an organisational capability, not just software. Inspired by how a hive operates—distinct roles working in tight coordination toward a shared goal—I brought business operations, product owners, architects, product designers, and engineers together into a single cross-functional community, Service Hive, aligned around a unified Target Operating Model. Rather than continuing to maintain bespoke, bank-specific portals, we committed to one centralised, API-driven platform integrated with Reward’s core content management system and external banking channels. The model shifted servicing from reactive ticket handling to proactive resolution, establishing standardised workflows and clear accountability measured directly against realised operational efficiency."
           ]
         },
         {
-          "h": "Key decisions",
-          "p": "<ul class=\"cs-list\"><li><b>Central solution vs multiple portals:</b> one central solution.</li><li><b>Custom OR custom + other:</b> need simple workflow, need assignment capability, need reporting capability.</li></ul>"
+          "h": "Architecture & Smart Resolutions",
+          "p": "We structured the platform around a three-layer API architecture: gateway APIs to exchange queries with partner banks, enabler APIs to power in-app self-service journeys (such as chatbots and IVR), and a centralised Service Hive hub for internal case management and reporting. Rather than attempting a risky big-bang migration, we focused the first release on automating missing-cashback claims—the highest-volume operational drain. The breakthrough was Smart Resolutions, enabled by a key architectural decision: capturing and storing the exact non-matching reason at the point of transaction matching rather than investigating it after a complaint was raised. Whenever a partner bank requested details for a purchase that did not qualify for cashback, our APIs immediately returned that stored reason directly inside the bank’s mobile app—answering the cardholder’s question at the point of inquiry and eliminating 80% of incoming cashback queries before a ticket was ever created."
         },
         {
-          "h": "Phased roadmap",
+          "h": "Outcomes & impact",
+          "p": "Service Hive transformed cardholder support from a manual cost centre into a scalable, commercially viable capability. By embedding Smart Resolutions directly into partner banking apps and unifying internal case management under a single operating model, the platform reduced incoming customer queries by 80% and delivered over £150K in annual operational savings per bank partnership. Beyond protecting margins as Reward onboarded millions of cardholders through new API banking partners, the standardised servicing model unlocked a new revenue stream—turning global cardholder support into a repeatable commercial offering."
+        },
+        {
+          "h": "Reflection",
           "p": [
-            "<ul class=\"cs-list\"><li><b>A. Gateway APIs:</b> bring queries / send results to bank.</li><li><b>B. Enabler APIs & backend APIs:</b> enabler APIs for in-app journeys; potentially usable for chatbots & IVR. Backend APIs allow pushing and pulling results to/from multiple products.</li><li><b>C. Service Hive:</b> internal query management & reporting.</li></ul>",
-            "The first release: the Missing Cashback Claim Validation Wizard, a point solution that consists of 2 elements: the service APIs and the UI.",
-            "System is able to scale to support 20,000 queries per month for first two years and 50,000 queries in next 5 years."
+            "Building and deploying the technology proved far less difficult than building the internal servicing capability itself. Designing APIs and automating claim validation were solvable engineering problems; the harder work was aligning fragmented operational and technical teams, shifting the organisation away from bespoke, reactive workarounds, and embedding a shared operating model that could scale alongside Reward’s global ambitions.",
+            "In February 2026, Rezolve AI acquired Reward for $230 million. <a class=\"inline-link\" href=\"https://rezolve.com/investors/news-release/rezolve-ai-plc-expands-core-ai-commerce-platform-with-acquisition-of-reward-loyalty-uk-limited/\" target=\"_blank\" rel=\"noopener noreferrer\">Read the press release ↗</a>"
           ]
-        },
-        {
-          "h": "Smart resolutions",
-          "p": [
-            "Innovated “Smart resolutions” for cashback-related queries, automating disqualification reasons, leading to an 80% reduction in customer queries and exceptional user experience on mobile applications.",
-            "When a bank requests transaction details and Reward provides the details of the transaction along with the offer and cashback, where cashback is not earned, Reward also provides the reason why cashback wasn’t earned. When no subsequent cashback-related query is raised, this is considered a smart resolution."
-          ]
-        },
-        {
-          "h": "Results",
-          "p": "<ul class=\"cs-list\"><li>Transformed the servicing capability through innovating an internal service management target operating model.</li><li>The new operating model was underpinned by a servicing system fully integrated with the internal content management system (CMS) and external banks via APIs.</li><li>New operating model enabled efficient customer query management, delivering internal cost savings of over £150K per year per bank partnership, and enabled an additional revenue stream.</li><li>Smart resolutions: 80% reduction in customer queries.</li></ul>"
-        },
-        {
-          "h": "What I learned",
-          "p": "Building and deploying the product was less difficult than building an internal servicing capability (Service Hive) within Reward."
         }
       ]
     },
@@ -437,19 +416,11 @@ window.SITE = {
         "Featured in AWS’s official Liberty Mutual case study"
       ],
       "storyIcons": {
-        "Context": "flag",
+        "Executive summary": "flag",
         "The challenge": "compass",
-        "Getting up to speed — and establishing credibility fast": "bolt",
-        "Defining the vision and success metrics": "star",
-        "Automated rating removed the two-expert bottleneck": "shield",
-        "The decision table work — translating the untranslatable": "layers",
-        "Prioritising coverage by revenue, not complexity": "chart",
-        "User research and UX decisions": "people",
-        "5-phase go-to-market plan": "kanban",
-        "Formal usability testing": "doc",
-        "Automation and document generation": "plus",
-        "Outcomes": "chart",
-        "What I learned": "star"
+        "Vision & strategic decisions": "star",
+        "Outcomes & impact": "chart",
+        "Reflection": "star"
       },
       "role": "Principal Product Owner",
       "results": [
@@ -472,102 +443,35 @@ window.SITE = {
       ],
       "story": [
         {
-          "h": "Context",
+          "h": "Executive summary",
           "p": [
-            "Liberty Mutual is a Fortune 100 insurer with over $39 billion in annual revenue. Their equine and livestock division had a clear growth target: become a top 3 equine and livestock insurer in the US, providing what the team called a “best in show” customer experience.",
-            "When I joined, there was no digital product. Brokers were working across three legacy systems — OPUS, Salesforce, and Genius — and the end-to-end process from submission to policy issuance occupied almost a full clock face of processing time. The business had 146 booked policies in 2020 and wanted to reach 5,000+ active brokers and $50M annual GWP.",
-            "I joined approximately one month after discovery had completed, with one day of context handover. Discovery was performed by junior members of staff, on a set template."
+            "Liberty Mutual’s equine and livestock division set out to become a top-three US insurer—targeting 5,000+ active brokers and $50M in annual gross written premium (GWP)—but had no digital product to support that scale. Underwriting depended on legacy systems, manual document creation, and two specialist underwriters holding decades of rating rules inside a complex spreadsheet. As Principal Product Owner, I led the 0-to-1 delivery of a serverless broker underwriting portal in 24 weeks, turning manual underwriting into an automated, self-service product. Within a year of launch, the portal had written about $5M in GWP—three times the division’s starting book—taking the business from a handful of brokers to hundreds. It cut underwriting processing time by about 75%, ran on roughly $140 per year in AWS infrastructure costs, and earned Liberty Mutual’s Q2 2021 CIO Excellence Award alongside a feature in AWS’s official Liberty Mutual case study."
           ]
         },
         {
           "h": "The challenge",
           "p": [
-            "No digital product existed. The business was entirely on manual and legacy processes.",
-            "The underwriting rules were locked inside a complex Excel workbook. The development team was using Fire Flash to run Excel inside their code, which was a very slow process. The workbook was slow, expert-dependent, and impossible to implement in code as-is. Nobody had dared to open it and translate it properly. The combinations ran into the thousands, driven by horse age, sex, breed, use, state variations, coverage type, and subjectivities.",
-            "Only two underwriters in the entire business could perform complex premium calculations. Every other person was an assistant. Scaling to thousands of brokers was structurally impossible without solving this.",
-            "Engineering’s initial MVP proposal was to have underwriters manually enter the premium rate. Technically simpler. Commercially fatal.",
-            "Document generation — invoices, policy documents, payment schedules — was entirely manual.",
-            "The product also had to pass Liberty Mutual compliance standards, meet US state-level regulatory requirements, operate across devices, integrate with Auth0 for broker authentication, and connect with Genius for legacy data — all as a greenfield build."
+            "When I joined the programme, Liberty Mutual’s equine and livestock division wrote a few hundred policies a year, with no digital product. The strategic target was to grow premium about thirtyfold, to 5,000+ active brokers and $50M in annual GWP, which meant overcoming four structural constraints:",
+            "<ul class=\"cs-list\"><li><b>A two-expert underwriting bottleneck.</b> Thousands of rating rules—spanning horse age, breed, use, coverage type, and US state variations—were locked inside a 20-year-old spreadsheet. Only two specialist underwriters in the business could run complex premium calculations, making broker scale structurally impossible.</li><li><b>Fragmented legacy workflows.</b> Brokers and staff navigated three disconnected legacy systems—spanning policy administration, CRM, and billing—with quote generation taking 25 minutes and policy issuance taking 52 minutes.</li><li><b>Manual document production.</b> Invoices, policy documents, and payment schedules were all created by hand, adding operational drag and error risk to every bound policy.</li><li><b>Regulated greenfield delivery.</b> The new portal had to satisfy Fortune 100 security and compliance standards, US state-level regulatory rules, broker authentication, and legacy billing integration—all from scratch.</li></ul>"
           ]
         },
         {
-          "h": "Getting up to speed — and establishing credibility fast",
-          "p": "I arrived one month post-discovery with minimal handover. I set myself one target for week one: write a single user story. I hit it. That small act of delivery signalled to the business that things were moving again. Heidi Philyaw, Director at Liberty Mutual, later wrote that I “joined about a month in, post discovery and framing, and didn’t miss a beat.”"
-        },
-        {
-          "h": "Defining the vision and success metrics",
+          "h": "Vision & strategic decisions",
           "p": [
-            "Before writing a single user story for the team, I ran structured product visioning to align everyone on what success looked like. The output was a vision board that defined 8 user segments, user needs, business goals, product goals, product metrics, business metrics, and revenue streams — all on one page.",
-            "I then built a formal KPI framework with three categories:",
-            "<ul class=\"cs-list\"><li><b>Growth</b> (agents onboarded, GWP, retention),</li><li><b>Frequency</b> (policies created, quoted vs bound, new vs renewal), and</li><li><b>Efficiency</b> (quote time, issue time, endorsement time — all measured per release).</li></ul>",
-            "North star metric: % of registered agents have written a policy without a 30-day gap.",
-            "This single number told us whether brokers were actively using the product or just registered on it."
+            "Before writing a single user story, I aligned stakeholders around a formal product vision and KPI framework anchored by one North Star metric: the percentage of registered brokers writing a policy without a 30-day gap—measuring genuine adoption rather than mere sign-ups. Delivering on that target required three deliberate commercial and architectural calls:",
+            "<ul class=\"cs-list\"><li><b>Automating rating in the MVP.</b> Engineering initially proposed manual premium entry to simplify delivery, which would have preserved the two-underwriter bottleneck. Using the growth plan and revenue projections, I secured alignment to automate rating from day one—tearing down the 20-year-old spreadsheet with underwriters and rebuilding thousands of rules into auditable decision tables so brokers could generate instant quotes independently.</li><li><b>Prioritising coverage by revenue, not ease.</b> Rather than tackling the simplest products first, I sequenced the roadmap around the highest-revenue, highest-frequency coverages (such as mortality and major medical), ensuring the portal generated meaningful GWP from its earliest release.</li><li><b>Staging billing and document automation cleanly.</b> We automated policy documents, invoices, and payment schedules end-to-end—cutting document generation time by 98%—and secured executive backing to integrate with the legacy billing system. Crucially, I dropped automated monthly billing from the initial release to avoid shipping a fragile workaround, launching a clean MVP and transitioning smoothly to full automation before billing cycles hit.</li></ul>"
           ]
         },
         {
-          "h": "Automated rating removed the two-expert bottleneck",
+          "h": "Outcomes & impact",
           "p": [
-            "The delivered MVP automated premium rating, allowing brokers to obtain quotes without waiting for either of the two specialist underwriters. Across the delivered portal, quote generation fell from 25 to 6 minutes and policy issuance from 52 to 13 minutes.",
-            "The initial engineering proposal required underwriters to enter premium rates manually. That would have left the business dependent on the same two experts, limiting its ability to grow towards the target of 5,000+ active brokers.",
-            "I used the business growth plan, underwriting training dependency and revenue projections to secure agreement that automated rating belonged in the MVP. Working with underwriters, I translated the complex rating workbook into decision tables that engineering could implement. The result was a working broker product with the rating knowledge built in, rather than another interface around a manual process."
+            "<ul class=\"cs-list\"><li><b>Commercial growth.</b> Within a year of launch, the portal had written about $5M in gross written premium—three times the division’s starting book—taking the business from a handful of brokers to hundreds, including over $1M from new strategic broker partnerships.</li><li><b>Operational efficiency.</b> Automated rating and end-to-end document generation cut underwriting processing time by about 75%, reducing quote generation from 25 to 6 minutes and policy issuance from 52 to 13 minutes.</li><li><b>Delivery & architecture.</b> Delivered 0-to-1 in 24 weeks within a Fortune 100 regulated environment, with serverless architecture keeping annual AWS infrastructure costs to roughly $140.</li><li><b>Industry & executive recognition.</b> Earned Liberty Mutual’s Q2 2021 CIO Excellence Award, internal recognition as an Exemplar team within Liberty IT, and external validation as a featured highlight in AWS’s official Liberty Mutual case study.</li></ul>"
           ]
         },
         {
-          "h": "The decision table work — translating the untranslatable",
+          "h": "Reflection",
           "p": [
-            "With engineering committed to automation, the problem was now mine to solve: how do you encode thousands of underwriting rules into something a developer can implement?",
-            "I took the Excel workbook apart completely. I analysed every combination of horse age, sex, breed, use, state variation, coverage type, and subjectivity condition. I then rebuilt the logic as decision tables — structured grids where every input combination maps to a defined output: a rate, an eligibility flag, or a triggered subjectivity requirement.",
-            "These decision tables were documented on the product Wiki and referenced directly from user stories, creating a traceable, auditable, and maintainable source of truth. No underwriter expertise required at runtime.",
-            "The result: brokers could now get an instant automated quote without any underwriter involvement whatsoever. This was the commercial unlock. It is what made 5,000+ brokers achievable."
-          ]
-        },
-        {
-          "h": "Prioritising coverage by revenue, not complexity",
-          "p": [
-            "With hundreds of possible coverage combinations to build, I prioritised by revenue potential and usage volume — not by technical ease.",
-            "The highest-revenue, highest-frequency coverages (mortality, major medical, less surgery) were built first. Lower-volume niche coverages came later.",
-            "This meant the product was generating real commercial value from the earliest possible release, not waiting for feature completeness."
-          ]
-        },
-        {
-          "h": "User research and UX decisions",
-          "p": [
-            "I ran formal user interviews and persona development with brokers and underwriters. The user research confirmed the two-expert bottleneck and shaped the automated rating decision. I also used empathy mapping and service design to define the full broker journey.",
-            "On UX, there was a genuine disagreement with the designer about the horse-entry flow: add all horses first, then return to add subjectivities — or add each horse with its full details before moving to the next. I favoured horse-by-horse. I backed the preference with A/B testing data from real brokers and underwriters. The horse-by-horse approach also handled US state variations more robustly at the point of data entry. The data settled it."
-          ]
-        },
-        {
-          "h": "5-phase go-to-market plan",
-          "p": [
-            "I defined the release and go-to-market strategy in five phases:",
-            "<ul class=\"cs-list\"><li><b>Phase 1:</b> Registered pilot agents — view and download existing policies, full security stack (pen testing, threat modelling, Auth0 authentication)</li><li><b>Phase 2.1:</b> Full quote, bind and issue, selected agents</li><li><b>Phase 2.2:</b> Full quote, bind and issue, pay on issuance — all registered agent base</li><li><b>Phase 3:</b> Insured self-service — view policies, pay my bill, access documents</li><li><b>Phase 4:</b> New broker onboarding process</li><li><b>Phase 5:</b> Wide market, advertising, farm product to direct insured channel</li></ul>"
-          ]
-        },
-        {
-          "h": "Formal usability testing",
-          "p": "Before the broker release, I ran formal usability testing with 5 real agents using a high-fidelity prototype. Feedback was synthesised across four areas: app summary, documents, billing, and worklist. Unprompted reactions from the agents included: “Used other portals — love yours”, “Info is thorough, absolutely perfect”, “I absolutely see myself using this.”"
-        },
-        {
-          "h": "Automation and document generation",
-          "p": [
-            "Automated invoice generation, policy documents and payment schedules entirely, eliminating all manual document creation. Reduced document generation time by 98%.",
-            "There was a lot of concern around payment and billing, and the business wanted it to stay entirely manual, due to previous failed system integration attempts and stakeholder issues. However, we raised two concerns:",
-            "<ul class=\"cs-list\"><li>The chance of manual errors</li><li>Single-person dependency</li></ul>",
-            "We engaged the billing system (Genius) stakeholders early in the cycle to align with our backlog delivery, and we created prototypes and hackathons. The CIO took notice via the director and provided budget for Genius team resources to work with us on the integration.",
-            "Deliberate trade-off: I dropped automated monthly billing from the initial release. A half-baked version — manual input triggering auto document generation — would have shipped faster but set a poor precedent. Monthly billing happened post-issuance anyway. We shipped a clean product. By the time billing cycles hit, we already had the solution fully automated; we had carefully planned the transition from manual to automated billing.",
-            "The product was subsequently shared at internal tech talks, town halls, architecture collaboration sessions and external conferences. It was also featured in AWS’s official Liberty Mutual case study."
-          ]
-        },
-        {
-          "h": "Outcomes",
-          "p": "<ul class=\"cs-list\"><li>$5 million in gross written premium through the portal at time of CIO award (July 2021)</li><li>$1 million+ in new GWP from new strategic broker partnerships</li><li>75% reduction in underwriting processing time — independently confirmed by CIO in company-wide recognition email</li><li>Policy issuance time reduced from 52 minutes to 13 minutes</li><li>Quote generation time reduced from 25 minutes to 6 minutes</li><li>0-to-1 delivery in 24 weeks in a Fortune 100 regulated environment</li><li>Annual AWS infrastructure run cost of approximately $140 — enabled by serverless architecture decision</li><li>Team recognised as Exemplar team within Liberty IT, winning multiple internal awards</li><li>CIO Excellence Award Q2 2021 — James McGlennon, CIO Liberty Mutual, named the product in a company-wide email to all US Tech and LIT employees and partners</li><li>Featured in AWS’s official Liberty Mutual case study — external validation of technical and product quality</li></ul>"
-        },
-        {
-          "h": "What I learned",
-          "p": [
-            "<b>Serverless was a real game changer.</b> Running a production insurance portal for about $140 a year, with no servers to manage, meant the team’s time went into the product rather than the infrastructure.",
-            "<b>A well-run organisation makes you faster.</b> Liberty already had processes in place, for example for security. Pen testing, threat modelling and authentication standards were ready to use, so we didn’t have to invent them, and that sped up development.",
-            "<b>In complex domains, the hard work is where the value is.</b> Insurance rules are complicated, and the easy path was to automate the Excel workbook as it was. I challenged that. Working with the underwriters, I tore down a 20-year-old spreadsheet and defined 20+ rating tables, each with hundreds of entries, from the workbook and the underwriters’ own knowledge. That knowledge now runs in the product, and it’s what made instant quotes possible."
+            "In complex, regulated domains, the commercial unlock lives in the hard work everyone else avoids. Wrapping a modern UI around the existing 20-year-old spreadsheet would have been faster to ship, but it would have preserved the exact bottleneck stopping the business from scaling. Taking the time to dismantle that logic into structured, auditable decision tables—paired with serverless architecture and Liberty Mutual’s mature security standards—allowed the team to focus its energy on product value rather than infrastructure overhead, proving that enterprise compliance and rapid 0-to-1 delivery are not mutually exclusive."
           ]
         }
       ],
