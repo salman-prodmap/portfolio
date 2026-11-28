@@ -445,7 +445,7 @@ window.SITE = {
         {
           "h": "Executive summary",
           "p": [
-            "Liberty Mutual’s equine and livestock division set out to become a top-three US insurer—targeting 5,000+ active brokers and $50M in annual gross written premium (GWP)—but had no digital product to support that scale. Underwriting depended on legacy systems, manual document creation, and two specialist underwriters holding decades of rating rules inside a complex spreadsheet. As Principal Product Owner, I led the 0-to-1 delivery of a serverless broker underwriting portal in 24 weeks, turning manual underwriting into an automated, self-service product. Within a year of launch, the portal had written about $5M in GWP—three times the division’s starting book—taking the business from a handful of brokers to hundreds. It cut underwriting processing time by about 75%, ran on roughly $140 per year in AWS infrastructure costs, and earned Liberty Mutual’s Q2 2021 CIO Excellence Award alongside a feature in AWS’s official Liberty Mutual case study."
+            "Liberty Mutual’s equine and livestock division set out to become a top-three US insurer—targeting 5,000+ active brokers and $50M in annual gross written premium (GWP)—but had no digital product to support that scale. Underwriting depended on legacy systems, manual document creation, and two specialist underwriters holding decades of rating rules inside a complex spreadsheet. As Principal Product Owner, I led the 0-to-1 delivery of a serverless broker underwriting portal in 24 weeks, turning manual underwriting into an automated, self-service platform later extended into Livestock. Within a year of launch, the portal had written about $5M in GWP—three times the division’s starting book—taking the business from a handful of brokers to hundreds. It cut underwriting processing time by about 75%, ran on roughly $140 per year in AWS infrastructure costs, and earned Liberty Mutual’s Q2 2021 CIO Excellence Award alongside a feature in AWS’s official Liberty Mutual case study."
           ]
         },
         {
@@ -458,14 +458,14 @@ window.SITE = {
         {
           "h": "Vision & strategic decisions",
           "p": [
-            "Before writing a single user story, I aligned stakeholders around a formal product vision and KPI framework anchored by one North Star metric: the percentage of registered brokers writing a policy without a 30-day gap—measuring genuine adoption rather than mere sign-ups. Delivering on that target required three deliberate commercial and architectural calls:",
-            "<ul class=\"cs-list\"><li><b>Automating rating in the MVP.</b> Engineering initially proposed manual premium entry to simplify delivery, which would have preserved the two-underwriter bottleneck. Using the growth plan and revenue projections, I secured alignment to automate rating from day one—tearing down the 20-year-old spreadsheet with underwriters and rebuilding thousands of rules into auditable decision tables so brokers could generate instant quotes independently.</li><li><b>Prioritising coverage by revenue, not ease.</b> Rather than tackling the simplest products first, I sequenced the roadmap around the highest-revenue, highest-frequency coverages (such as mortality and major medical), ensuring the portal generated meaningful GWP from its earliest release.</li><li><b>Staging billing and document automation cleanly.</b> We automated policy documents, invoices, and payment schedules end-to-end—cutting document generation time by 98%—and secured executive backing to integrate with the legacy billing system. Crucially, I dropped automated monthly billing from the initial release to avoid shipping a fragile workaround, launching a clean MVP and transitioning smoothly to full automation before billing cycles hit.</li></ul>"
+            "Before writing a single user story, I aligned stakeholders around a formal product vision and KPI framework anchored by one North Star metric: the percentage of registered brokers writing a policy without a 30-day gap—measuring genuine adoption rather than mere sign-ups. Delivering on that target required four deliberate commercial and architectural calls:",
+            "<ul class=\"cs-list\"><li><b>Automating rating in the MVP.</b> Engineering initially proposed manual premium entry to simplify delivery, which would have preserved the two-underwriter bottleneck. Using the growth plan and revenue projections, I secured alignment to automate rating from day one—tearing down the 20-year-old spreadsheet with underwriters and rebuilding thousands of rules into auditable decision tables so brokers could generate instant quotes independently.</li><li><b>Prioritising coverage by revenue, not ease.</b> Rather than tackling the simplest products first, I sequenced the roadmap around the highest-revenue, highest-frequency coverages (such as mortality and major medical), ensuring the portal generated meaningful GWP from its earliest release.</li><li><b>Staging billing and document automation cleanly.</b> We automated policy documents, invoices, and payment schedules end-to-end—cutting document generation time by 98%—and overcame past integration resistance through early prototypes and hackathons that unlocked CIO-funded resources for the legacy billing integration. Crucially, I dropped automated monthly billing from the initial release to avoid shipping a fragile workaround, launching a clean MVP and transitioning smoothly to full automation before billing cycles hit.</li><li><b>Scaling into a multi-line platform.</b> Beyond the initial Equine launch, I owned a 12–18 month multi-line roadmap that reused the core portal architecture to expand into Livestock insurance, turning a single-line MVP into a repeatable platform across the division.</li></ul>"
           ]
         },
         {
           "h": "Outcomes & impact",
           "p": [
-            "<ul class=\"cs-list\"><li><b>Commercial growth.</b> Within a year of launch, the portal had written about $5M in gross written premium—three times the division’s starting book—taking the business from a handful of brokers to hundreds, including over $1M from new strategic broker partnerships.</li><li><b>Operational efficiency.</b> Automated rating and end-to-end document generation cut underwriting processing time by about 75%, reducing quote generation from 25 to 6 minutes and policy issuance from 52 to 13 minutes.</li><li><b>Delivery & architecture.</b> Delivered 0-to-1 in 24 weeks within a Fortune 100 regulated environment, with serverless architecture keeping annual AWS infrastructure costs to roughly $140.</li><li><b>Industry & executive recognition.</b> Earned Liberty Mutual’s Q2 2021 CIO Excellence Award, internal recognition as an Exemplar team within Liberty IT, and external validation as a featured highlight in AWS’s official Liberty Mutual case study.</li></ul>"
+            "<ul class=\"cs-list\"><li><b>Commercial growth.</b> Within a year of launch, the portal had written about $5M in gross written premium—three times the division’s starting book—taking the business from a handful of brokers to hundreds, including over $1M from new strategic broker partnerships.</li><li><b>Operational efficiency.</b> Automated rating, end-to-end document generation, and billing integration cut underwriting processing time by about 75% (reducing quote generation from 25 to 6 minutes and policy issuance from 52 to 13 minutes) while saving hundreds of internal billing hours each month.</li><li><b>Platform scale & architecture.</b> Delivered 0-to-1 in 24 weeks within a Fortune 100 regulated environment, running on serverless AWS infrastructure for roughly $140 a year, and extended onto a second line of business (Livestock) using the same core platform.</li><li><b>Industry & executive recognition.</b> Earned Liberty Mutual’s Q2 2021 CIO Excellence Award, internal recognition as an Exemplar team within Liberty IT, and external validation as a featured highlight in AWS’s official Liberty Mutual case study.</li></ul>"
           ]
         },
         {
@@ -545,16 +545,11 @@ window.SITE = {
         ]
       ],
       "storyIcons": {
-        "Context": "flag",
-        "About the project": "compass",
-        "From an idea to a product": "bolt",
-        "GenuScan": "layers",
-        "Reporting for the directors": "chart",
-        "Benefits": "star",
-        "The Associate": "people",
-        "Results": "chart",
-        "What I learned": "star",
-        "Source": "doc"
+        "Executive summary": "flag",
+        "The challenge": "compass",
+        "Approach & key decisions": "layers",
+        "Outcomes & impact": "chart",
+        "Reflection": "star"
       },
       "role": "KTP Associate (Business Analyst)",
       "results": [
@@ -565,57 +560,35 @@ window.SITE = {
       ],
       "story": [
         {
-          "h": "Context",
+          "h": "Executive summary",
           "p": [
-            "COPYRITE was my first exposure to working in England, and in industry.",
-            "<p>Copyrite Business Solutions Ltd was established in 1993 and is a small to medium-sized enterprise (SME) based in Wimborne, Dorset. The Company is one of the leading suppliers of print, software and IT solutions for UK businesses. It prides itself on providing a complete office service from supplying machinery such as photocopiers, printers, fax machines and scanners to offering software, managed IT services, support and service engineers to customers.</p>"
+            "At the start of my career, I joined Copyrite Business Solutions—a UK print and IT services SME—through a Knowledge Transfer Partnership (KTP) with Bournemouth University to help the business expand beyond office hardware into software-led document management. Starting from nothing more than an unformed concept, I researched the opportunity, secured funding for the SDK, trained at Ricoh headquarters in Düsseldorf, and built GenuScan from scratch: a configurable document-scanning connector that linked office hardware directly to electronic document management systems. Rolled out across existing and new customers, the product generated an estimated £150K+ in annual added value, embedded a software-driven service capability within the business, and was selected by the UK Technology Strategy Board as a published national KTP case study."
           ]
         },
         {
-          "h": "About the project",
-          "p": "<p>Copyrite recognised the opportunity for introducing advanced business and IT skills to complement its existing range of services. The Company wanted to use a model-based approach in the design of value-added electronic document management (EDM) software applications. Copyrite identified that it could better respond to customers’ requests for business consultancy by implementing best-practice business integration and workflow management procedures. Copyrite also anticipated access to a vast market that would include the majority of UK office-based businesses. The Company looked to Bournemouth University for guidance and support through collaboration.</p>"
-        },
-        {
-          "h": "From an idea to a product",
-          "p": "The company just had an idea; they had heard about it, nothing more. That was my brief. From there, I did research, played around with the technology, explained the concept and got approval for funding to buy the SDK. I prototyped, got trained at Ricoh headquarters in Düsseldorf, travelled, spoke to clients and showed them, and spoke to our document management provider to agree the interface. GenuScan was configurable, and I documented the configurations and how to do them."
-        },
-        {
-          "h": "GenuScan",
-          "p": "<p>The development of GenuScan was one of the key successes of the project. This is a ‘generic connector’ that enables documents to be scanned in and transferred to the document control application, running on a PC. This function can be customised to meet user needs and it can be run without specialised hardware or software skills.</p>"
-        },
-        {
-          "h": "Reporting for the directors",
-          "p": "On the side, I offered to create reports for the company using Crystal Reports, which saved the directors many hours of requesting reports from vendors. To produce crisp Crystal Reports, I had to work with the vendor to understand their data model."
-        },
-        {
-          "h": "Benefits",
-          "p": "<p>This KTP project successfully fulfilled its aim of implementing business integration and workflow management procedures in-house. It was also able to extend its EDM systems by building on enabling technologies that could be used by its customers.</p><p>The KTP project has ushered in a culture change within Copyrite such that IT solutions are now seen as crucial to the success of its business operations. New skills have been introduced including an improved understanding of document control applications, ways of increasing the visibility of business data and a greater understanding of customer needs. New capabilities have also been acquired, such as new functions to increase sales and access markets, and these will provide a long-term legacy from the KTP. The Company now has the ability to manage, modify and manipulate new products. Copyrite also has the understanding necessary to develop subsequent versions of new products, and these capabilities will help to maintain performance and retain a competitive edge.</p><p>As a result of the project, the Company has a higher profile within its existing markets and the confidence and ability to exploit new markets. GenuScan has been rolled out to current and new customers. Already it is estimated that the annual added value of these products and services will be in excess of £150,000. The Company can rely on its new culture, where new IT capabilities are embraced, to provide a healthy competitive advantage. It also has the appropriate systems and procedures to underpin its business operations and support business growth in the future.</p>"
-        },
-        {
-          "h": "The Associate",
+          "h": "The challenge",
           "p": [
-            "<p>The Associate needed an understanding of both advanced business and IT skills for this KTP project. He has been praised because his performance and initiative exceeded what was required. He has acquired a good grounding in the work of the Company, its business practices, its customers’ needs and the challenges that face an SME. This enabled him to develop the GenuScan product and associated IT solutions. The Associate has increased his knowledge of business development and also associated software and IT skills. He received training in proprietary packages associated with document management and process control. In addition, he has improved his skills and abilities in project management, leadership, teamwork, communication and negotiation. He was offered a position with the Company.</p>",
-            "<p>“I really enjoyed taking on responsibility at the start of my career, it helped me developing my technical and project management skills. It also gave me a sense of achievement.”</p>"
+            "Copyrite Business Solutions was an established Dorset SME supplying office hardware—photocopiers, printers, and scanners—alongside managed IT services. Leadership recognised a clear commercial opportunity to move up the value chain into software-led electronic document management (EDM) and business consultancy, opening access to the wider UK office market. However, three gaps stood in the way:",
+            "<ul class=\"cs-list\"><li><b>No in-house software capability.</b> Copyrite had deep hardware and service expertise, but lacked the internal software engineering, integration, and workflow management skills needed to build or maintain digital products.</li><li><b>An unformed brief.</b> The starting point for the flagship connector product was simply an idea the directors had heard about—with no specification, technical architecture, or commercial validation.</li><li><b>Fragmented customer workflows.</b> Office clients needed a straightforward way to scan physical documents directly into their PC-based document control systems without requiring specialised hardware or IT support.</li></ul>"
           ]
         },
         {
-          "h": "Results",
+          "h": "Approach & key decisions",
           "p": [
-            "<p><b>For Copyrite:</b></p>",
-            "<ul class=\"cs-list\"><li>Culture change embedded to embrace IT solutions</li><li>New software and applications to provide greater access to business data</li><li>A new product that can be changed and refined to exploit new markets</li><li>Integrated systems established to enhance workflow management</li><li>Annual sales turnover is expected to rise by over £150,000</li></ul>",
-            "<p><b>For me:</b></p>",
-            "<ul class=\"cs-list\"><li>Improved skills in providing advanced business and IT solutions</li><li>Experience of product development</li><li>Professional development and greater awareness of business realities</li><li>Offer of employment for the Associate by the Company</li></ul>",
-            "It is a published study, selected as a case study by the Technology Strategy Board, UK."
+            "Turning an unformed idea into a commercial product in a hardware-led SME required wearing both product and engineering hats from day one. I structured the delivery around three priorities:",
+            "<ul class=\"cs-list\"><li><b>Validating the concept before committing budget.</b> Starting from a blank brief, I researched the technology, built early proofs of concept, and made the commercial case to the directors to fund the Ricoh SDK. After completing specialist training at Ricoh headquarters in Düsseldorf, I took working prototypes directly to clients in the field to validate usability and demand before locking down the final design.</li><li><b>Designing for configurability and scale.</b> I negotiated the integration interface with Copyrite’s document management provider and built GenuScan using folder-level integration and text-file-based configuration—creating a lightweight, generic connector that transferred scanned documents directly into PC-based document control systems. Making the product configurable through simple text files and documenting every setup pattern meant customers could adapt it without specialised IT skills, and Copyrite’s team could deploy and refine future versions independently.</li><li><b>Building lasting internal capability.</b> Rather than leaving behind a black-box tool, I worked alongside Bournemouth University to embed business integration and workflow management practices in-house. Outside the core brief, I also partnered with software vendors to map their data models and build management reporting in Crystal Reports—giving directors direct visibility into business data and eliminating hours of vendor report requests.</li></ul>"
           ]
         },
         {
-          "h": "What I learned",
-          "p": "I built the product using folder-level integration, which at the time I thought was the incorrect way. Later in my career I realised I was well ahead: the integration I created for the end-to-end GenuScan product, along with its configurations, was a top-notch product. When I went into a pure engineering firm, I found the products there were poor. So I could have stayed at COPYRITE, learned more from the industry and kept building the capability, but I did not know all that at the time."
+          "h": "Outcomes & impact",
+          "p": [
+            "<ul class=\"cs-list\"><li><b>Commercial value.</b> Rolled out GenuScan across existing and new clients, generating an estimated £150K+ in annual added value and positioning Copyrite to compete in new UK office software markets.</li><li><b>Organisational capability.</b> Embedded in-house business integration and workflow management practices, shifting company culture so IT solutions became central to operations—and giving Copyrite the internal capability to manage, refine, and build future product versions independently.</li><li><b>Executive visibility.</b> Built management reporting directly from vendor data models in Crystal Reports, improving access to business data and saving directors hours previously spent requesting vendor reports.</li><li><b>External recognition.</b> Selected and published by the UK Technology Strategy Board as a national Knowledge Transfer Partnership showcase (Case Study 1097), praising performance and initiative as exceeding expectations, and resulting in a permanent job offer from Copyrite.</li></ul>"
+          ]
         },
         {
-          "h": "Source",
+          "h": "Reflection",
           "p": [
-            "Refer to the case study published by the Technology Strategy Board: “Copyrite Business Solutions Ltd: KTP helps grow software skills and business systems to exploit new markets” (Knowledge Transfer Partnerships case study 1097).",
+            "At the time, I worried that choosing folder-level integration and text-file-based configuration was too pragmatic—that a “proper” engineering solution should have been more complex. Only later, after moving into pure software engineering organisations and seeing over-engineered products fail in the field, did I realise how well-judged that design was. GenuScan worked because it was simple, configurable, and built around real customer workflows rather than technical vanity—a principle that has anchored my product and transformation work ever since.",
             "<p class=\"cs-nav\"><a class=\"inline-link\" href=\"assets/docs/copyrite-ktp-case-study.pdf\" target=\"_blank\" rel=\"noopener\">Read the published KTP case study (PDF) ↗</a></p>"
           ]
         }

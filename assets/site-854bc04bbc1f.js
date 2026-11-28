@@ -670,7 +670,7 @@ window.portfolioHome = function(S) {
       'reward-gmm':['From concept to flagship global platform','Product leadership and the golden thread','Impact and commercial outcomes','Media coverage'],
       'service-hive':['The challenge','Architecture & Smart Resolutions','Outcomes & impact','Reflection'],
       'liberty-equine':['The challenge','Vision & strategic decisions','Outcomes & impact','Reflection'],
-      'copyrite-genuscan':['About the project','From an idea to a product','Results','What I learned'],
+      'copyrite-genuscan':['The challenge','Approach & key decisions','Outcomes & impact','Reflection'],
       'hr-coc':['The challenge','Key decisions','Outcomes','What I learned'],
       olcs:['Diagnosis and constraints','What I built and changed','Outcomes','What I learned']
     };
