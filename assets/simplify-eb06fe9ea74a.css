@@ -1748,3 +1748,5 @@ body[data-page="home"] .recommendation-head-meta{margin-top:4px;font-size:13px;l
 @media(max-width:640px){body[data-page="home"] .recommendation-head-text h3{font-size:20px}}
 /* Wide partner wordmarks (Ricoh): same 40 px tile height, width as needed. */
 .cs2-plist .pp img[src*="ricoh-wordmark"]{box-sizing:border-box;width:112px;height:40px;padding:0 11px;object-fit:contain}
+/* Phone: the contact panel's Download CV menu is placed from the left of the button row, so it never runs off the screen edge. */
+@media(max-width:640px){.hiring-contact .contact-actions{position:relative}.hiring-contact .cv-downloads{position:static}.hiring-contact .cv-download-menu{left:0;right:auto}}
