@@ -366,7 +366,7 @@ window.SITE = {
     },
     {
       "id": "liberty-equine",
-      "title": "Liberty Mutual — Equine & Livestock Underwriting Portal",
+      "title": "Liberty Mutual — equine & livestock underwriting portal",
       "company": "Liberty IT · Liberty Mutual",
       "year": "Feb 2020 – Sep 2021",
       "tags": [
