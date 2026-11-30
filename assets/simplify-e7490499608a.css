@@ -1750,3 +1750,7 @@ body[data-page="home"] .recommendation-head-meta{margin-top:4px;font-size:13px;l
 .cs2-plist .pp img[src*="ricoh-wordmark"]{box-sizing:border-box;width:112px;height:40px;padding:0 11px;object-fit:contain}
 /* Phone: the contact panel's Download CV menu is placed from the left of the button row, so it never runs off the screen edge. */
 @media(max-width:640px){.hiring-contact .contact-actions{position:relative}.hiring-contact .cv-downloads{position:static}.hiring-contact .cv-download-menu{left:0;right:auto}}
+/* Phone: role cards. A smaller title and logo slot give the words more room; the dates sit on their own line with no leading dot. */
+@media(max-width:640px){body[data-page="home"] .experience-row .experience-position b{font-size:17px;line-height:1.3}body[data-page="home"] .experience-row .experience-logo-slot{width:52px}body[data-page="home"] .experience-row .experience-identity{gap:12px}body[data-page="home"] .experience-position>.experience-meta-date{display:block}body[data-page="home"] .experience-meta-sep{display:none}}
+/* Phone: small text links get an invisible 44 px tall tap area; how they look does not change. */
+@media(max-width:640px){body[data-page="home"] main .quiet-link{position:relative}body[data-page="home"] main .quiet-link::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}}
