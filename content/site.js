@@ -536,12 +536,12 @@ window.SITE = {
           "assets/logos/bournemouth_university_logo.jpg"
         ],
         [
-          "Ricoh",
-          "assets/logos/ricoh-wordmark-v001.png"
-        ],
-        [
           "Technology Strategy Board",
           "assets/logos/technology-strategy-board-crown-v003.svg"
+        ],
+        [
+          "Ricoh",
+          "assets/logos/ricoh-wordmark-v001.png"
         ]
       ],
       "storyIcons": {
