@@ -537,11 +537,11 @@ window.SITE = {
         ],
         [
           "Ricoh",
-          ""
+          "assets/logos/ricoh-wordmark-v001.png"
         ],
         [
           "Technology Strategy Board",
-          ""
+          "assets/logos/technology-strategy-board-crown-v003.svg"
         ]
       ],
       "storyIcons": {

@@ -1746,3 +1746,5 @@ body[data-page="home"] .recommendation-head-text{min-width:0}
 body[data-page="home"] .recommendation-head-text h3{margin:0;font-size:22px;line-height:1.3}
 body[data-page="home"] .recommendation-head-meta{margin-top:4px;font-size:13px;line-height:1.5;color:#475569}
 @media(max-width:640px){body[data-page="home"] .recommendation-head-text h3{font-size:20px}}
+/* Wide partner wordmarks (Ricoh): same 40 px tile height, width as needed. */
+.cs2-plist .pp img[src*="ricoh-wordmark"]{box-sizing:border-box;width:112px;height:40px;padding:0 11px;object-fit:contain}
