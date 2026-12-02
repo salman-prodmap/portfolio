@@ -93,7 +93,7 @@ window.SITE = {
       "Architecture & strategy"
     ],
     "headline": "From complex business problems to products that <span class=\"hl\">work at scale.</span>",
-    "sub": "I lead business and technology teams to deliver complex transformation—from strategy to operational readiness.",
+    "sub": "I don’t just set direction—I get complex work built and shipped. Combining hands-on product craft with AI-enabled delivery, I work across strategy, architecture, commercial and stakeholder alignment, and governance to take messy business problems all the way to operational readiness.",
     "photo": "",
     "spec": [],
     "kpis": [
