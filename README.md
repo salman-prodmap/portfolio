@@ -1,4 +1,4 @@
-# Salman Abdul Ghaffar — Product Leadership Portfolio
+# Salman Abdul Ghaffar: Product Leadership Portfolio
 
 **[Visit the live portfolio →](https://salman.prodmap.co.uk/)**
 
