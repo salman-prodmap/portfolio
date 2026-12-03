@@ -1137,7 +1137,7 @@ body[data-page="home"] .career-journey-visual{max-width:900px;overflow:visible;p
 .experience-logo-slot .experience-mark-mbot img{width:44px;height:44px;filter:saturate(.35) brightness(1.12);opacity:.68}
 @media(max-width:640px){.experience-logo-slot{width:72px;height:56px}.experience-logo-slot .experience-mark:has(img[src*="ey-supplied"]){width:56px;height:56px}.experience-logo-slot .experience-mark img[src*="ey-supplied"]{width:132px;height:66px}.experience-logo-slot .experience-mark-mbot img{width:40px;height:40px}}
 
-/* Homepage capability link and Process chapter diagram — 17 October 2026. */
+/* Homepage capability link and Process chapter diagram, 17 October 2026. */
 .hero-capability-map{margin:0;width:100%;max-width:360px;justify-self:end;align-self:center}
 .hero-capability-map>a{display:block;color:inherit}
 .hero-capability-map img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
@@ -1150,7 +1150,7 @@ body[data-page="home"] .career-journey-visual{max-width:900px;overflow:visible;p
 .approach-chapter-layout>.diagram-dialog{grid-column:1/-1}
 @media(max-width:640px){.hero-capability-map{max-width:280px;justify-self:center}.approach-process-visual{max-width:330px;margin-top:18px}}
 
-/* Compact hero pairing and distinct realised benefits — 17 October 2026. */
+/* Compact hero pairing and distinct realised benefits, 17 October 2026. */
 @media(min-width:861px){body[data-page="home"] .hero-layout{column-gap:32px}.hero-capability-map{max-width:320px;justify-self:start}}
 @media(max-width:860px){.hero-capability-map{max-width:300px;justify-self:center}}
 @media(max-width:640px){.hero-capability-map{max-width:260px}}
